@@ -1,0 +1,50 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="Niblit Hunt (Working Title)"
+run/main_scene="res://scenes/main.tscn"
+config/features=PackedStringArray("4.8", "Forward Plus")
+boot_splash/bg_color=Color(0.055, 0.075, 0.06, 1)
+boot_splash/show_image=false
+
+[autoload]
+
+GameData="*res://autoload/game_data.gd"
+InputSetup="*res://autoload/input_setup.gd"
+GameState="*res://autoload/game_state.gd"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/size/window_width_override=1280
+window/size/window_height_override=720
+window/stretch/mode="canvas_items"
+
+[filesystem]
+
+import/blender/enabled=false
+
+[physics]
+
+3d/physics_engine="Jolt Physics"
+
+[rendering]
+
+; MSAA 2x, not 4x: MSAA 4x plus SSAO renders black surfaces on the RX 580.
+anti_aliasing/quality/msaa_3d=1
+anti_aliasing/quality/use_taa=true
+anti_aliasing/quality/use_debanding=true
+lights_and_shadows/directional_shadow/size=4096
+lights_and_shadows/directional_shadow/soft_shadow_filter_quality=3
+textures/default_filters/anisotropic_filtering_level=3
+environment/defaults/default_clear_color=Color(0.36, 0.48, 0.56, 1)

@@ -1,0 +1,268 @@
+﻿{
+    "monsters":  {
+                     "brambletusk":  {
+                                         "name":  "Brambletusk",
+                                         "title":  "Mossbacked Glade Tyrant",
+                                         "max_hp":  1250,
+                                         "walk_speed":  2.4,
+                                         "chase_speed":  3.9,
+                                         "rage_speed":  5.0,
+                                         "retreat_speed":  2.0,
+                                         "turn_speed":  2.6,
+                                         "notice_range":  24.0,
+                                         "chase_range":  46.0,
+                                         "attack_range":  8.0,
+                                         "melee_range":  5.0,
+                                         "rage_threshold":  0.55,
+                                         "retreat_threshold":  0.22,
+                                         "rage_damage_mult":  1.25,
+                                         "rage_telegraph_mult":  0.86,
+                                         "rage_cooldown_mult":  0.68,
+                                         "capture_pods":  2,
+                                         "trap_time":  6.5,
+                                         "stagger_threshold":  190.0,
+                                         "posture_max":  100.0,
+                                         "hit_zones":  {
+                                                           "head":  {
+                                                                        "mult":  1.55,
+                                                                        "radius":  0.85
+                                                                    },
+                                                           "body":  {
+                                                                        "mult":  1.0,
+                                                                        "radius":  1.25
+                                                                    },
+                                                           "tail":  {
+                                                                        "mult":  0.8,
+                                                                        "radius":  0.7,
+                                                                        "part_hp":  210.0
+                                                                    }
+                                                       },
+                                         "attacks":  {
+                                                         "tusk_lunge":  {
+                                                                            "name":  "Tusk Lunge",
+                                                                            "anim":  "lunge",
+                                                                            "telegraph":  0.84,
+                                                                            "active":  0.3,
+                                                                            "recovery":  0.72,
+                                                                            "range":  8.0,
+                                                                            "hit_range":  5.5,
+                                                                            "lunge_distance":  6.0,
+                                                                            "damage":  22,
+                                                                            "knockback":  8.0,
+                                                                            "cooldown":  1.7,
+                                                                            "shape":  "line",
+                                                                            "width":  3.6,
+                                                                            "kind":  "charge"
+                                                                        },
+                                                         "crest_slam":  {
+                                                                            "name":  "Crest Slam",
+                                                                            "anim":  "slam",
+                                                                            "telegraph":  1.04,
+                                                                            "active":  0.24,
+                                                                            "recovery":  0.95,
+                                                                            "range":  5.8,
+                                                                            "aoe_radius":  4.2,
+                                                                            "forward_offset":  2.4,
+                                                                            "damage":  30,
+                                                                            "knockback":  11.0,
+                                                                            "cooldown":  2.3,
+                                                                            "shape":  "circle",
+                                                                            "unblockable":  true,
+                                                                            "kind":  "heavy"
+                                                                        },
+                                                         "tail_sweep":  {
+                                                                            "name":  "Tail Sweep",
+                                                                            "anim":  "tail_sweep",
+                                                                            "telegraph":  0.78,
+                                                                            "active":  0.3,
+                                                                            "recovery":  0.9,
+                                                                            "range":  5.6,
+                                                                            "aoe_radius":  5.6,
+                                                                            "damage":  26,
+                                                                            "knockback":  12.0,
+                                                                            "cooldown":  2.0,
+                                                                            "shape":  "circle",
+                                                                            "requires_tail":  true,
+                                                                            "kind":  "sweep"
+                                                                        },
+                                                         "aerial_pounce":  {
+                                                                               "anim":  "lunge",
+                                                                               "aerial_height":  2.6,
+                                                                               "width":  4.2,
+                                                                               "knockback":  10,
+                                                                               "telegraph":  0.74,
+                                                                               "damage":  28,
+                                                                               "name":  "Aerial Pounce",
+                                                                               "hit_range":  4.8,
+                                                                               "kind":  "aerial",
+                                                                               "aerial":  true,
+                                                                               "shape":  "line",
+                                                                               "cooldown":  2.4,
+                                                                               "lunge_distance":  6.5,
+                                                                               "range":  9.5,
+                                                                               "active":  0.34,
+                                                                               "recovery":  0.78
+                                                                           }
+                                                     },
+                                         "attack_cycle":  [
+                                                              "tusk_lunge",
+                                                              "crest_slam",
+                                                              "aerial_pounce",
+                                                              "tail_sweep"
+                                                          ],
+                                         "carve_count":  3,
+                                         "carve_table":  [
+                                                             [
+                                                                 "bramble_hide"
+                                                             ],
+                                                             [
+                                                                 "bramble_hide",
+                                                                 "gladebone_shard"
+                                                             ],
+                                                             [
+                                                                 "gladebone_shard",
+                                                                 "crest_ember"
+                                                             ]
+                                                         ],
+                                         "tail_carve":  [
+                                                            "gladebone_shard"
+                                                        ],
+                                         "capture_bonus":  {
+                                                               "bramble_hide":  2,
+                                                               "gladebone_shard":  1,
+                                                               "crest_ember":  1
+                                                           }
+                                     },
+                     "thornback":  {
+                                       "name":  "Thornback",
+                                       "title":  "Ridgeback Ambusher",
+                                       "max_hp":  900,
+                                       "walk_speed":  2.8,
+                                       "chase_speed":  4.6,
+                                       "rage_speed":  5.8,
+                                       "retreat_speed":  2.4,
+                                       "turn_speed":  3.0,
+                                       "notice_range":  26.0,
+                                       "chase_range":  50.0,
+                                       "attack_range":  7.0,
+                                       "melee_range":  4.5,
+                                       "rage_threshold":  0.5,
+                                       "retreat_threshold":  0.18,
+                                       "rage_damage_mult":  1.3,
+                                       "rage_telegraph_mult":  0.78,
+                                       "rage_cooldown_mult":  0.62,
+                                       "capture_pods":  3,
+                                       "trap_time":  5.5,
+                                       "stagger_threshold":  150.0,
+                                       "posture_max":  85.0,
+                                       "hit_zones":  {
+                                                         "head":  {
+                                                                      "mult":  1.6,
+                                                                      "radius":  0.75
+                                                                  },
+                                                         "body":  {
+                                                                      "mult":  1.0,
+                                                                      "radius":  1.15
+                                                                  },
+                                                         "tail":  {
+                                                                      "mult":  0.85,
+                                                                      "radius":  0.65,
+                                                                      "part_hp":  160.0
+                                                                  }
+                                                     },
+                                       "attacks":  {
+                                                       "horn_charge":  {
+                                                                           "name":  "Horn Charge",
+                                                                           "anim":  "lunge",
+                                                                           "telegraph":  0.62,
+                                                                           "active":  0.28,
+                                                                           "recovery":  0.6,
+                                                                           "range":  9.0,
+                                                                           "hit_range":  6.0,
+                                                                           "lunge_distance":  8.0,
+                                                                           "damage":  24,
+                                                                           "knockback":  9.0,
+                                                                           "cooldown":  1.5,
+                                                                           "shape":  "line",
+                                                                           "width":  3.0,
+                                                                           "kind":  "charge"
+                                                                       },
+                                                       "ridge_slam":  {
+                                                                          "name":  "Ridge Slam",
+                                                                          "anim":  "slam",
+                                                                          "telegraph":  0.8,
+                                                                          "active":  0.22,
+                                                                          "recovery":  0.85,
+                                                                          "range":  5.0,
+                                                                          "aoe_radius":  3.8,
+                                                                          "forward_offset":  2.0,
+                                                                          "damage":  28,
+                                                                          "knockback":  10.0,
+                                                                          "cooldown":  2.0,
+                                                                          "shape":  "circle",
+                                                                          "kind":  "heavy"
+                                                                      },
+                                                       "tail_whip":  {
+                                                                         "name":  "Tail Whip",
+                                                                         "anim":  "tail_sweep",
+                                                                         "telegraph":  0.58,
+                                                                         "active":  0.26,
+                                                                         "recovery":  0.75,
+                                                                         "range":  5.0,
+                                                                         "aoe_radius":  5.0,
+                                                                         "damage":  22,
+                                                                         "knockback":  11.0,
+                                                                         "cooldown":  1.8,
+                                                                         "shape":  "circle",
+                                                                         "requires_tail":  true,
+                                                                         "kind":  "sweep"
+                                                                     },
+                                                       "aerial_pounce":  {
+                                                                             "anim":  "lunge",
+                                                                             "aerial_height":  2.4,
+                                                                             "width":  3.8,
+                                                                             "knockback":  9.5,
+                                                                             "telegraph":  0.6,
+                                                                             "damage":  26,
+                                                                             "name":  "Aerial Pounce",
+                                                                             "hit_range":  4.5,
+                                                                             "kind":  "aerial",
+                                                                             "aerial":  true,
+                                                                             "shape":  "line",
+                                                                             "cooldown":  2.2,
+                                                                             "lunge_distance":  7,
+                                                                             "range":  9,
+                                                                             "active":  0.32,
+                                                                             "recovery":  0.72
+                                                                         }
+                                                   },
+                                       "attack_cycle":  [
+                                                            "horn_charge",
+                                                            "ridge_slam",
+                                                            "aerial_pounce",
+                                                            "tail_whip"
+                                                        ],
+                                       "carve_count":  3,
+                                       "carve_table":  [
+                                                           [
+                                                               "bramble_hide"
+                                                           ],
+                                                           [
+                                                               "bramble_hide",
+                                                               "gladebone_shard"
+                                                           ],
+                                                           [
+                                                               "gladebone_shard",
+                                                               "crest_ember"
+                                                           ]
+                                                       ],
+                                       "tail_carve":  [
+                                                          "gladebone_shard"
+                                                      ],
+                                       "capture_bonus":  {
+                                                             "bramble_hide":  1,
+                                                             "gladebone_shard":  1
+                                                         }
+                                   }
+                 }
+}

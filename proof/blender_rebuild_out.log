@@ -1,0 +1,741 @@
+[brindlewatch] build terrain from CC0 textures
+[brindlewatch] build four village huts
+[brindlewatch] hut HutNW at (-10.8, 0, 7.6) yaw 25
+[brindlewatch] hut HutNE at (10.8, 0, 8.0) yaw -25
+[brindlewatch] hut HutSW at (-10.0, 0, 22.6) yaw 150
+[brindlewatch] hut HutSE at (10.4, 0, 22.8) yaw -150
+[brindlewatch] build gate, board, supply, smithy
+[brindlewatch] build trail landmarks
+[brindlewatch] build glade arch, boulder ring and den
+[brindlewatch] import downloaded CC0 props
+01:05:22 | INFO: Data are loaded, start creating Blender stuff
+01:05:22 | INFO: Blender create Mesh node potted_plant_01_base_low
+01:05:22 | INFO: Blender create Mesh node Circle.008
+01:05:22 | INFO: Blender create Mesh node Circle.002
+01:05:22 | INFO: Blender create Mesh node Plane.070
+01:05:22 | INFO: glTF import finished in 0.31s
+[brindlewatch] decimated potted_plant_01 to 4178 faces
+[brindlewatch] prop potted_plant_01 height 0.90 at (-14.8, 0.06, 4.2)
+01:05:25 | INFO: Data are loaded, start creating Blender stuff
+01:05:25 | INFO: Blender create Mesh node potted_plant_01_base_low
+01:05:25 | INFO: Blender create Mesh node Circle.008
+01:05:25 | INFO: Blender create Mesh node Circle.002
+01:05:25 | INFO: Blender create Mesh node Plane.070
+01:05:25 | INFO: glTF import finished in 0.28s
+[brindlewatch] decimated potted_plant_01 to 4178 faces
+[brindlewatch] prop potted_plant_01 height 0.90 at (15.4, 0.06, 3.2)
+01:05:28 | INFO: Data are loaded, start creating Blender stuff
+01:05:28 | INFO: Blender create Mesh node potted_plant_01_base_low
+01:05:28 | INFO: Blender create Mesh node Circle.008
+01:05:28 | INFO: Blender create Mesh node Circle.002
+01:05:28 | INFO: Blender create Mesh node Plane.070
+01:05:28 | INFO: glTF import finished in 0.30s
+[brindlewatch] decimated potted_plant_01 to 4178 faces
+[brindlewatch] prop potted_plant_01 height 0.90 at (-13.6, 0.06, 28.8)
+01:05:31 | INFO: Data are loaded, start creating Blender stuff
+01:05:31 | INFO: Blender create Mesh node potted_plant_01_base_low
+01:05:31 | INFO: Blender create Mesh node Circle.008
+01:05:31 | INFO: Blender create Mesh node Circle.002
+01:05:31 | INFO: Blender create Mesh node Plane.070
+01:05:32 | INFO: glTF import finished in 0.39s
+[brindlewatch] decimated potted_plant_01 to 4178 faces
+[brindlewatch] prop potted_plant_01 height 0.90 at (14.5, 0.06, 27.0)
+01:05:34 | INFO: Data are loaded, start creating Blender stuff
+01:05:34 | INFO: Blender create Mesh node tt_01_rep.001
+01:05:34 | INFO: glTF import finished in 0.10s
+[brindlewatch] decimated tree_stump_01 to 4000 faces
+[brindlewatch] prop tree_stump_01 height 1.00 at (-8.0, 0.02, -5.0)
+01:05:35 | INFO: Data are loaded, start creating Blender stuff
+01:05:35 | INFO: Blender create Mesh node tt_01_rep.001
+01:05:35 | INFO: glTF import finished in 0.09s
+[brindlewatch] decimated tree_stump_01 to 4000 faces
+[brindlewatch] prop tree_stump_01 height 1.00 at (7.2, 0.02, -13.0)
+01:05:36 | INFO: Data are loaded, start creating Blender stuff
+01:05:36 | INFO: Blender create Mesh node tt_01_rep.001
+01:05:36 | INFO: glTF import finished in 0.08s
+[brindlewatch] decimated tree_stump_01 to 4000 faces
+[brindlewatch] prop tree_stump_01 height 1.00 at (-6.8, 0.02, -26.0)
+01:05:37 | INFO: Data are loaded, start creating Blender stuff
+01:05:37 | INFO: Blender create Mesh node tt_01_rep.001
+01:05:37 | INFO: glTF import finished in 0.09s
+[brindlewatch] decimated tree_stump_01 to 4000 faces
+[brindlewatch] prop tree_stump_01 height 1.00 at (9.0, 0.02, -31.5)
+01:05:37 | INFO: Data are loaded, start creating Blender stuff
+01:05:37 | INFO: Blender create Mesh node tt_01_rep.001
+01:05:37 | INFO: glTF import finished in 0.09s
+[brindlewatch] decimated tree_stump_01 to 4000 faces
+[brindlewatch] prop tree_stump_01 height 1.00 at (-20.0, 0.02, -57.0)
+01:05:38 | INFO: Data are loaded, start creating Blender stuff
+01:05:38 | INFO: Blender create Mesh node tt_01_rep.001
+01:05:38 | INFO: glTF import finished in 0.09s
+[brindlewatch] decimated tree_stump_01 to 4000 faces
+[brindlewatch] prop tree_stump_01 height 1.00 at (21.0, 0.02, -74.0)
+01:05:39 | INFO: Data are loaded, start creating Blender stuff
+01:05:39 | INFO: Blender create Mesh node rock_PROXY_5m.002
+01:05:39 | INFO: glTF import finished in 0.22s
+[brindlewatch] decimated boulder_01 to 26611 faces
+[brindlewatch] prop boulder_01 height 1.70 at (-5.0, 0.02, 12.0)
+01:05:40 | INFO: Data are loaded, start creating Blender stuff
+01:05:40 | INFO: Blender create Mesh node rock_PROXY_5m.002
+01:05:41 | INFO: glTF import finished in 0.15s
+[brindlewatch] decimated boulder_01 to 26611 faces
+[brindlewatch] prop boulder_01 height 1.60 at (7.5, 0.02, 12.6)
+01:05:42 | INFO: Data are loaded, start creating Blender stuff
+01:05:42 | INFO: Blender create Mesh node rock_PROXY_5m.002
+01:05:42 | INFO: glTF import finished in 0.15s
+[brindlewatch] decimated boulder_01 to 26611 faces
+[brindlewatch] prop boulder_01 height 2.20 at (-19.5, 0.02, -60.0)
+01:05:44 | INFO: Data are loaded, start creating Blender stuff
+01:05:44 | INFO: Blender create Mesh node rock_PROXY_5m.002
+01:05:44 | INFO: glTF import finished in 0.19s
+[brindlewatch] decimated boulder_01 to 26611 faces
+[brindlewatch] prop boulder_01 height 2.40 at (19.0, 0.02, -83.0)
+01:05:45 | INFO: Data are loaded, start creating Blender stuff
+01:05:45 | INFO: Blender create Mesh node rock_PROXY_5m.002
+01:05:45 | INFO: glTF import finished in 0.15s
+[brindlewatch] decimated boulder_01 to 26611 faces
+[brindlewatch] prop boulder_01 height 2.00 at (4.0, 0.02, -43.0)
+01:05:47 | INFO: Data are loaded, start creating Blender stuff
+01:05:47 | INFO: Blender create Mesh node modelShape.005
+01:05:47 | INFO: Blender create Mesh node modelShape.002
+01:05:47 | INFO: Blender create Mesh node modelShape
+01:05:47 | INFO: Blender create Mesh node medium.001
+01:05:47 | INFO: Blender create Mesh node modelShape.003
+01:05:47 | INFO: Blender create Mesh node mesh1-geometry.003
+01:05:47 | INFO: glTF import finished in 0.16s
+[brindlewatch] decimated rock_moss_set_01 to 3998 faces
+[brindlewatch] prop rock_moss_set_01 height 1.60 at (-7.0, 0.02, 0.0)
+01:05:48 | INFO: Data are loaded, start creating Blender stuff
+01:05:48 | INFO: Blender create Mesh node modelShape.005
+01:05:48 | INFO: Blender create Mesh node modelShape.002
+01:05:48 | INFO: Blender create Mesh node modelShape
+01:05:48 | INFO: Blender create Mesh node medium.001
+01:05:48 | INFO: Blender create Mesh node modelShape.003
+01:05:48 | INFO: Blender create Mesh node mesh1-geometry.003
+01:05:48 | INFO: glTF import finished in 0.14s
+[brindlewatch] decimated rock_moss_set_01 to 3998 faces
+[brindlewatch] prop rock_moss_set_01 height 1.80 at (8.0, 0.02, -8.0)
+01:05:49 | INFO: Data are loaded, start creating Blender stuff
+01:05:49 | INFO: Blender create Mesh node modelShape.005
+01:05:49 | INFO: Blender create Mesh node modelShape.002
+01:05:49 | INFO: Blender create Mesh node modelShape
+01:05:49 | INFO: Blender create Mesh node medium.001
+01:05:49 | INFO: Blender create Mesh node modelShape.003
+01:05:49 | INFO: Blender create Mesh node mesh1-geometry.003
+01:05:49 | INFO: glTF import finished in 0.14s
+[brindlewatch] decimated rock_moss_set_01 to 3998 faces
+[brindlewatch] prop rock_moss_set_01 height 2.00 at (-21.0, 0.02, -70.0)
+01:05:50 | INFO: Data are loaded, start creating Blender stuff
+01:05:50 | INFO: Blender create Mesh node modelShape.005
+01:05:50 | INFO: Blender create Mesh node modelShape.002
+01:05:50 | INFO: Blender create Mesh node modelShape
+01:05:50 | INFO: Blender create Mesh node medium.001
+01:05:50 | INFO: Blender create Mesh node modelShape.003
+01:05:50 | INFO: Blender create Mesh node mesh1-geometry.003
+01:05:50 | INFO: glTF import finished in 0.13s
+[brindlewatch] decimated rock_moss_set_01 to 3998 faces
+[brindlewatch] prop rock_moss_set_01 height 1.80 at (20.0, 0.02, -48.0)
+[brindlewatch] build glade stream, bridge and extra life
+01:05:51 | INFO: Data are loaded, start creating Blender stuff
+01:05:51 | INFO: Blender create Mesh node potted_plant_01_base_low
+01:05:51 | INFO: Blender create Mesh node Circle.008
+01:05:51 | INFO: Blender create Mesh node Circle.002
+01:05:51 | INFO: Blender create Mesh node Plane.070
+01:05:51 | INFO: glTF import finished in 0.28s
+[brindlewatch] decimated potted_plant_01 to 4178 faces
+[brindlewatch] prop potted_plant_01 height 0.75 at (-16.0, 0.06, 13.0)
+01:05:54 | INFO: Data are loaded, start creating Blender stuff
+01:05:54 | INFO: Blender create Mesh node potted_plant_01_base_low
+01:05:54 | INFO: Blender create Mesh node Circle.008
+01:05:54 | INFO: Blender create Mesh node Circle.002
+01:05:54 | INFO: Blender create Mesh node Plane.070
+01:05:54 | INFO: glTF import finished in 0.34s
+[brindlewatch] decimated potted_plant_01 to 4178 faces
+[brindlewatch] prop potted_plant_01 height 0.75 at (16.2, 0.06, 14.5)
+01:05:57 | INFO: Data are loaded, start creating Blender stuff
+01:05:57 | INFO: Blender create Mesh node tt_01_rep.001
+01:05:57 | INFO: glTF import finished in 0.09s
+[brindlewatch] decimated tree_stump_01 to 4000 faces
+[brindlewatch] prop tree_stump_01 height 0.85 at (-22.0, 0.02, -70.0)
+01:05:58 | INFO: Data are loaded, start creating Blender stuff
+01:05:58 | INFO: Blender create Mesh node tt_01_rep.001
+01:05:58 | INFO: glTF import finished in 0.09s
+[brindlewatch] decimated tree_stump_01 to 4000 faces
+[brindlewatch] prop tree_stump_01 height 0.85 at (24.0, 0.02, -52.0)
+[brindlewatch] set stage and render preview
+Blender 4.5.17 LTS (hash 2f5ec98689b8 built 2026-11-24 01:33:45)
+Saved: 'D:\NiblitAIOS\repositories\niblit-hunt\renders\blender_brindlewatch.png'
+Time: 00:01.84 (Saving: 00:00.35)
+
+Info: Saved as "brindlewatch.blend"
+[brindlewatch] preview written: D:\NiblitAIOS\repositories\niblit-hunt\renders\blender_brindlewatch.png
+INFO Draco mesh compression is available, use library at D:\NiblitAIOS\toolchains\blender\blender-4.5.17-windows-x64\4.5\scripts\addons_core\io_scene_gltf2\extern_draco.dll
+01:06:01 | INFO: Starting glTF 2.0 export
+01:06:01 | INFO: Extracting primitive: GroundMesh
+01:06:01 | INFO: Primitives created: 1
+01:06:01 | INFO: Extracting primitive: PlazaMesh
+01:06:01 | INFO: Primitives created: 1
+01:06:01 | INFO: Extracting primitive: PlazaInlayMesh
+01:06:01 | INFO: Primitives created: 1
+01:06:01 | INFO: Extracting primitive: GladeMossMesh
+01:06:01 | INFO: Primitives created: 1
+01:06:01 | INFO: Extracting primitive: GladeHeartMesh
+01:06:01 | INFO: Primitives created: 1
+01:06:01 | INFO: Extracting primitive: Trail_00Mesh
+01:06:01 | INFO: Primitives created: 1
+01:06:01 | INFO: Extracting primitive: Trail_01Mesh
+01:06:01 | INFO: Primitives created: 1
+01:06:01 | INFO: Extracting primitive: Trail_02Mesh
+01:06:01 | INFO: Primitives created: 1
+01:06:01 | INFO: Extracting primitive: Trail_03Mesh
+01:06:01 | INFO: Primitives created: 1
+01:06:01 | INFO: Extracting primitive: Trail_04Mesh
+01:06:01 | INFO: Primitives created: 1
+01:06:01 | INFO: Extracting primitive: Trail_05Mesh
+01:06:01 | INFO: Primitives created: 1
+01:06:01 | INFO: Extracting primitive: Trail_06Mesh
+01:06:01 | INFO: Primitives created: 1
+01:06:01 | INFO: Extracting primitive: Trail_07Mesh
+01:06:01 | INFO: Primitives created: 1
+01:06:01 | INFO: Extracting primitive: Trail_08Mesh
+01:06:01 | INFO: Primitives created: 1
+01:06:01 | INFO: Extracting primitive: Trail_09Mesh
+01:06:01 | INFO: Primitives created: 1
+01:06:01 | INFO: Extracting primitive: Trail_10Mesh
+01:06:01 | INFO: Primitives created: 1
+01:06:01 | INFO: Extracting primitive: Trail_11Mesh
+01:06:01 | INFO: Primitives created: 1
+01:06:01 | INFO: Extracting primitive: Trail_12Mesh
+01:06:01 | INFO: Primitives created: 1
+01:06:01 | INFO: Extracting primitive: Trail_13Mesh
+01:06:01 | INFO: Primitives created: 1
+01:06:01 | INFO: Extracting primitive: PlazaPathMesh
+01:06:01 | INFO: Primitives created: 1
+01:06:01 | INFO: Extracting primitive: COL_HutNW_FootMesh
+01:06:01 | INFO: Primitives created: 1
+01:06:01 | INFO: Extracting primitive: COL_HutNW_WallMesh
+01:06:01 | INFO: Primitives created: 1
+01:06:01 | INFO: Extracting primitive: COL_HutNW_RoofMesh
+01:06:01 | INFO: Primitives created: 1
+01:06:01 | INFO: Extracting primitive: COL_HutNW_RidgeMesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: HutDoorMesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: HutDoorLintelMesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: HutWindowLMesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: HutWindowRMesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: HutBeamLMesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: HutBeamRMesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: HutChimneyMesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: HutBannerMesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_HutNE_FootMesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_HutNE_WallMesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_HutNE_RoofMesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_HutNE_RidgeMesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: HutDoorMesh.001
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: HutDoorLintelMesh.001
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: HutWindowLMesh.001
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: HutWindowRMesh.001
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: HutBeamLMesh.001
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: HutBeamRMesh.001
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: HutChimneyMesh.001
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: HutBannerMesh.001
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_HutSW_FootMesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_HutSW_WallMesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_HutSW_RoofMesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_HutSW_RidgeMesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: HutDoorMesh.002
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: HutDoorLintelMesh.002
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: HutWindowLMesh.002
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: HutWindowRMesh.002
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: HutBeamLMesh.002
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: HutBeamRMesh.002
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: HutChimneyMesh.002
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: HutBannerMesh.002
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_HutSE_FootMesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_HutSE_WallMesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_HutSE_RoofMesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_HutSE_RidgeMesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: HutDoorMesh.003
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: HutDoorLintelMesh.003
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: HutWindowLMesh.003
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: HutWindowRMesh.003
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: HutBeamLMesh.003
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: HutBeamRMesh.003
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: HutChimneyMesh.003
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: HutBannerMesh.003
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_GatePost-1Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_Palisade-1_0Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_PalisadeTip-1_0Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_Palisade-1_1Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_PalisadeTip-1_1Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_Palisade-1_2Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_PalisadeTip-1_2Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_Palisade-1_3Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_PalisadeTip-1_3Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_GatePost1Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_Palisade1_0Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_PalisadeTip1_0Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_Palisade1_1Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_PalisadeTip1_1Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_Palisade1_2Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_PalisadeTip1_2Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_Palisade1_3Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_PalisadeTip1_3Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_GateBeamMesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: VIS_GateSignMesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: VIS_GateBannerLMesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: VIS_GateBannerRMesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_BoardPost-1Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_BoardPost1Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_BoardPanelMesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_BoardRoofMesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: VIS_NoticeAMesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: VIS_NoticeBMesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: VIS_NoticeCMesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: VIS_BoardSealMesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: VIS_BoardLanternMesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_ChestBaseMesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_ChestLidMesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: VIS_ChestBand-1Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: VIS_ChestBand1Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: VIS_ChestLockMesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_SupplyCrateMesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_SupplySackMesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: ForgeBaseMesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: ForgeTopMesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: ForgeCoalsMesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: ChimneyMesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: ChimneyCapMesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: CanopyMesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: CanopyPost-1Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: CanopyPost1Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: AnvilStumpMesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: AnvilBaseMesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: AnvilTopMesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: TemperBarrelMesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: TemperWaterMesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: QuenchBladeMesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_Barrel0Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: VIS_BarrelBand0Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_Barrel1Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: VIS_BarrelBand1Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_Barrel2Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: VIS_BarrelBand2Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_Barrel3Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: VIS_BarrelBand3Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_Barrel4Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: VIS_BarrelBand4Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: VIS_Crate0Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: VIS_CrateLid0Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: VIS_Crate1Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: VIS_CrateLid1Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: VIS_Crate2Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: VIS_CrateLid2Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: VIS_Crate3Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: VIS_CrateLid3Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_LanternPost0Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: VIS_Lantern0Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_LanternPost1Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: VIS_Lantern1Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_LanternPost2Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: VIS_Lantern2Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_LanternPost3Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: VIS_Lantern3Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_FallenLogMesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_LogStub0Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_LogStub1Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_LogStub2Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_LogStub3Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_TrailPost0Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: VIS_TrailLantern0Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_TrailPost1Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: VIS_TrailLantern1Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_TrailPost2Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: VIS_TrailLantern2Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_ArchPillar-1Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_ArchMoss-1Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_ArchPillar1Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_ArchMoss1Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_ArchLintelMesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_ArchCapMesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_Cliff00Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: VIS_CliffMoss00Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_Cliff01Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_Cliff02Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: VIS_CliffMoss02Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_Cliff03Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_Cliff04Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: VIS_CliffMoss04Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_Cliff05Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_Cliff08Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: VIS_CliffMoss08Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_Cliff09Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_Cliff10Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: VIS_CliffMoss10Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_Cliff11Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_Cliff12Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: VIS_CliffMoss12Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_Cliff13Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_Cliff14Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: VIS_CliffMoss14Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_Cliff15Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_Cliff16Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: VIS_CliffMoss16Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_Cliff17Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_Cliff18Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: VIS_CliffMoss18Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_Cliff19Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_Cliff20Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: VIS_CliffMoss20Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_Cliff21Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_Cliff22Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: VIS_CliffMoss22Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_Cliff23Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_Cliff24Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: VIS_CliffMoss24Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_Cliff25Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_DenRock0Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_DenRock1Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_DenRock2Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_DenRoofMesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_StandingStone0Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: VIS_StoneRune0Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_StandingStone1Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: VIS_StoneRune1Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_StandingStone2Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: VIS_StoneRune2Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_StandingStone3Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: VIS_StoneRune3Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: COL_StandingStone4Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: VIS_StoneRune4Mesh
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: VIS_Prop_potted_plant_01_213Mesh
+01:06:02 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+01:06:02 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+01:06:02 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+01:06:02 | INFO: Primitives created: 2
+01:06:02 | INFO: Extracting primitive: VIS_Prop_potted_plant_01_214Mesh
+01:06:02 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+01:06:02 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+01:06:02 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+01:06:02 | INFO: Primitives created: 2
+01:06:02 | INFO: Extracting primitive: VIS_Prop_potted_plant_01_215Mesh
+01:06:02 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+01:06:02 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+01:06:02 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+01:06:02 | INFO: Primitives created: 2
+01:06:02 | INFO: Extracting primitive: VIS_Prop_potted_plant_01_216Mesh
+01:06:02 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+01:06:02 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+01:06:02 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+01:06:02 | INFO: Primitives created: 2
+01:06:02 | INFO: Extracting primitive: VIS_Prop_tree_stump_01_217Mesh
+01:06:02 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: VIS_Prop_tree_stump_01_218Mesh
+01:06:02 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: VIS_Prop_tree_stump_01_219Mesh
+01:06:02 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: VIS_Prop_tree_stump_01_220Mesh
+01:06:02 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: VIS_Prop_tree_stump_01_221Mesh
+01:06:02 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: VIS_Prop_tree_stump_01_222Mesh
+01:06:02 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+01:06:02 | INFO: Primitives created: 1
+01:06:02 | INFO: Extracting primitive: VIS_Prop_boulder_01_223Mesh
+01:06:03 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+01:06:03 | INFO: Primitives created: 1
+01:06:03 | INFO: Extracting primitive: VIS_Prop_boulder_01_224Mesh
+01:06:03 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+01:06:03 | INFO: Primitives created: 1
+01:06:03 | INFO: Extracting primitive: VIS_Prop_boulder_01_225Mesh
+01:06:03 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+01:06:03 | INFO: Primitives created: 1
+01:06:03 | INFO: Extracting primitive: VIS_Prop_boulder_01_226Mesh
+01:06:03 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+01:06:03 | INFO: Primitives created: 1
+01:06:03 | INFO: Extracting primitive: VIS_Prop_boulder_01_227Mesh
+01:06:03 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+01:06:03 | INFO: Primitives created: 1
+01:06:03 | INFO: Extracting primitive: VIS_Prop_rock_moss_set_01_228Mesh
+01:06:03 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+01:06:03 | INFO: Primitives created: 1
+01:06:03 | INFO: Extracting primitive: VIS_Prop_rock_moss_set_01_229Mesh
+01:06:03 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+01:06:03 | INFO: Primitives created: 1
+01:06:03 | INFO: Extracting primitive: VIS_Prop_rock_moss_set_01_230Mesh
+01:06:03 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+01:06:03 | INFO: Primitives created: 1
+01:06:03 | INFO: Extracting primitive: VIS_Prop_rock_moss_set_01_231Mesh
+01:06:03 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+01:06:03 | INFO: Primitives created: 1
+01:06:03 | INFO: Extracting primitive: VIS_StreamBed0Mesh
+01:06:03 | INFO: Primitives created: 1
+01:06:03 | INFO: Extracting primitive: VIS_StreamWater0Mesh
+01:06:03 | INFO: Primitives created: 1
+01:06:03 | INFO: Extracting primitive: VIS_StreamBed1Mesh
+01:06:03 | INFO: Primitives created: 1
+01:06:03 | INFO: Extracting primitive: VIS_StreamWater1Mesh
+01:06:03 | INFO: Primitives created: 1
+01:06:03 | INFO: Extracting primitive: VIS_StreamBed2Mesh
+01:06:03 | INFO: Primitives created: 1
+01:06:03 | INFO: Extracting primitive: VIS_StreamWater2Mesh
+01:06:03 | INFO: Primitives created: 1
+01:06:03 | INFO: Extracting primitive: VIS_StreamBed3Mesh
+01:06:03 | INFO: Primitives created: 1
+01:06:03 | INFO: Extracting primitive: VIS_StreamWater3Mesh
+01:06:03 | INFO: Primitives created: 1
+01:06:03 | INFO: Extracting primitive: VIS_StreamBed4Mesh
+01:06:03 | INFO: Primitives created: 1
+01:06:03 | INFO: Extracting primitive: VIS_StreamWater4Mesh
+01:06:03 | INFO: Primitives created: 1
+01:06:03 | INFO: Extracting primitive: VIS_StreamBed5Mesh
+01:06:03 | INFO: Primitives created: 1
+01:06:03 | INFO: Extracting primitive: VIS_StreamWater5Mesh
+01:06:03 | INFO: Primitives created: 1
+01:06:03 | INFO: Extracting primitive: VIS_StreamStone0Mesh
+01:06:03 | INFO: Primitives created: 1
+01:06:03 | INFO: Extracting primitive: VIS_StreamStone1Mesh
+01:06:03 | INFO: Primitives created: 1
+01:06:03 | INFO: Extracting primitive: VIS_StreamStone2Mesh
+01:06:03 | INFO: Primitives created: 1
+01:06:03 | INFO: Extracting primitive: COL_StreamBridgeDeckMesh
+01:06:03 | INFO: Primitives created: 1
+01:06:03 | INFO: Extracting primitive: COL_StreamBridgeRail-1Mesh
+01:06:03 | INFO: Primitives created: 1
+01:06:03 | INFO: Extracting primitive: COL_StreamBridgeRail1Mesh
+01:06:03 | INFO: Primitives created: 1
+01:06:03 | INFO: Extracting primitive: VIS_Prop_potted_plant_01_250Mesh
+01:06:03 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+01:06:03 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+01:06:03 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+01:06:03 | INFO: Primitives created: 2
+01:06:03 | INFO: Extracting primitive: VIS_Prop_potted_plant_01_251Mesh
+01:06:03 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+01:06:03 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+01:06:03 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+01:06:03 | INFO: Primitives created: 2
+01:06:03 | INFO: Extracting primitive: VIS_Prop_tree_stump_01_252Mesh
+01:06:03 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+01:06:03 | INFO: Primitives created: 1
+01:06:03 | INFO: Extracting primitive: VIS_Prop_tree_stump_01_253Mesh
+01:06:03 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+01:06:03 | INFO: Primitives created: 1
+01:06:03 | INFO: Extracting primitive: VIS_CampStone0Mesh
+01:06:03 | INFO: Primitives created: 1
+01:06:03 | INFO: Extracting primitive: VIS_CampStone1Mesh
+01:06:03 | INFO: Primitives created: 1
+01:06:03 | INFO: Extracting primitive: VIS_CampStone2Mesh
+01:06:03 | INFO: Primitives created: 1
+01:06:03 | INFO: Extracting primitive: VIS_CampStone3Mesh
+01:06:03 | INFO: Primitives created: 1
+01:06:03 | INFO: Extracting primitive: VIS_CampStone4Mesh
+01:06:03 | INFO: Primitives created: 1
+01:06:03 | INFO: Extracting primitive: VIS_CampStone5Mesh
+01:06:03 | INFO: Primitives created: 1
+01:06:03 | INFO: Extracting primitive: VIS_CampStone6Mesh
+01:06:03 | INFO: Primitives created: 1
+01:06:03 | INFO: Extracting primitive: VIS_CampStone7Mesh
+01:06:03 | INFO: Primitives created: 1
+01:06:03 | INFO: Extracting primitive: VIS_CampEmberMesh
+01:06:03 | INFO: Primitives created: 1
+01:06:04 | INFO: Finished glTF 2.0 export in 2.29146409034729 s
+
+[brindlewatch] meshes=263 polygons=211294
+[brindlewatch] glb=D:\NiblitAIOS\repositories\niblit-hunt\assets\world\brindlewatch_set.glb bytes=30959944
+[brindlewatch] DONE
+
+Blender quit

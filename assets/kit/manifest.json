@@ -1,0 +1,120 @@
+{
+ "licence": "CC0",
+ "source": "https://polyhaven.com",
+ "files": [
+  {
+   "path": "hdri/sky_day_1k.hdr",
+   "asset": "kloofendal_48d_partly_cloudy_puresky",
+   "licence": "CC0",
+   "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/kloofendal_48d_partly_cloudy_puresky_1k.hdr"
+  },
+  {
+   "path": "hdri/sky_night_1k.hdr",
+   "asset": "dikhololo_night",
+   "licence": "CC0",
+   "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/dikhololo_night_1k.hdr"
+  },
+  {
+   "path": "hdri/sky_dusk_1k.hdr",
+   "asset": "venice_sunset",
+   "licence": "CC0",
+   "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/venice_sunset_1k.hdr"
+  },
+  {
+   "path": "textures/aerial_grass_rock_Diffuse_1k.jpg",
+   "asset": "aerial_grass_rock",
+   "licence": "CC0",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/aerial_grass_rock/aerial_grass_rock_diff_1k.jpg"
+  },
+  {
+   "path": "textures/aerial_grass_rock_nor_gl_1k.jpg",
+   "asset": "aerial_grass_rock",
+   "licence": "CC0",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/aerial_grass_rock/aerial_grass_rock_nor_gl_1k.jpg"
+  },
+  {
+   "path": "textures/brown_mud_leaves_01_Diffuse_1k.jpg",
+   "asset": "brown_mud_leaves_01",
+   "licence": "CC0",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_mud_leaves_01/brown_mud_leaves_01_diff_1k.jpg"
+  },
+  {
+   "path": "textures/brown_mud_leaves_01_nor_gl_1k.jpg",
+   "asset": "brown_mud_leaves_01",
+   "licence": "CC0",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_mud_leaves_01/brown_mud_leaves_01_nor_gl_1k.jpg"
+  },
+  {
+   "path": "textures/cobblestone_floor_08_Diffuse_1k.jpg",
+   "asset": "cobblestone_floor_08",
+   "licence": "CC0",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cobblestone_floor_08/cobblestone_floor_08_diff_1k.jpg"
+  },
+  {
+   "path": "textures/cobblestone_floor_08_nor_gl_1k.jpg",
+   "asset": "cobblestone_floor_08",
+   "licence": "CC0",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cobblestone_floor_08/cobblestone_floor_08_nor_gl_1k.jpg"
+  },
+  {
+   "path": "textures/sand_01_Diffuse_1k.jpg",
+   "asset": "sand_01",
+   "licence": "CC0",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/sand_01/sand_01_diff_1k.jpg"
+  },
+  {
+   "path": "textures/sand_01_nor_gl_1k.jpg",
+   "asset": "sand_01",
+   "licence": "CC0",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/sand_01/sand_01_nor_gl_1k.jpg"
+  },
+  {
+   "path": "models/boulder_01/boulder_01_1k.gltf",
+   "asset": "boulder_01",
+   "licence": "CC0",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/boulder_01/boulder_01_1k.gltf"
+  },
+  {
+   "path": "models/rock_moss_set_01/rock_moss_set_01_1k.gltf",
+   "asset": "rock_moss_set_01",
+   "licence": "CC0",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/rock_moss_set_01/rock_moss_set_01_1k.gltf"
+  },
+  {
+   "path": "models/tree_stump_01/tree_stump_01_1k.gltf",
+   "asset": "tree_stump_01",
+   "licence": "CC0",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/tree_stump_01/tree_stump_01_1k.gltf"
+  },
+  {
+   "path": "models/potted_plant_01/potted_plant_01_1k.gltf",
+   "asset": "potted_plant_01",
+   "licence": "CC0",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/potted_plant_01/potted_plant_01_1k.gltf"
+  },
+  {
+   "path": "textures/brown_planks_05_Diffuse_1k.jpg",
+   "asset": "brown_planks_05",
+   "licence": "CC0",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_planks_05/brown_planks_05_diff_1k.jpg"
+  },
+  {
+   "path": "textures/brown_planks_05_nor_gl_1k.jpg",
+   "asset": "brown_planks_05",
+   "licence": "CC0",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_planks_05/brown_planks_05_nor_gl_1k.jpg"
+  },
+  {
+   "path": "textures/bark_brown_02_Diffuse_1k.jpg",
+   "asset": "bark_brown_02",
+   "licence": "CC0",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/bark_brown_02/bark_brown_02_diff_1k.jpg"
+  },
+  {
+   "path": "textures/bark_brown_02_nor_gl_1k.jpg",
+   "asset": "bark_brown_02",
+   "licence": "CC0",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/bark_brown_02/bark_brown_02_nor_gl_1k.jpg"
+  }
+ ]
+}

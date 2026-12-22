@@ -1,0 +1,59 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Vulkan 1.3.260 - Forward+ - Using Device #0: AMD - Radeon RX 580 Series
+
+[main] mode=perf engine=4.8-stable (official) physics=Jolt Physics save_path=res://proof/perf_save.json
+[blender] set loaded: 138 static COL_ meshes, 138 trimesh colliders
+[perf] adapter=Radeon RX 580 Series vendor=AMD driver=vulkan api=vulkan method=forward_plus window=(1280, 720) viewport=(1280.0, 720.0)
+[perf] msaa_3d=0 directional_shadows=1024 physics=Jolt Physics
+[perf] HIGH /root/Main/BlenderSetLoader/BrindlewatchSet/COL_HutDoor center=(-9.69274, 9.974526, -1.12) size=(1.909794, 0.219999, 2.422505)
+[perf] HIGH /root/Main/BlenderSetLoader/BrindlewatchSet/COL_HutDoorLintel center=(-9.684288, 9.992653, -2.32) size=(1.399281, 0.280001, 0.780158)
+[perf] HIGH /root/Main/BlenderSetLoader/BrindlewatchSet/COL_HutWindowL center=(-11.25811, 10.28519, -1.93) size=(0.884253, 0.18, 0.880316)
+[perf] HIGH /root/Main/BlenderSetLoader/BrindlewatchSet/COL_HutWindowR center=(-8.448559, 8.975071, -1.93) size=(0.652645, 0.18, 0.671571)
+[perf] HIGH /root/Main/BlenderSetLoader/BrindlewatchSet/COL_HutBeamL center=(-12.06707, 10.41967, -1.55) size=(1.994041, 0.24, 1.994041)
+[perf] HIGH /root/Main/BlenderSetLoader/BrindlewatchSet/COL_HutBeamR center=(-7.825551, 8.441814, -1.55) size=(0.445768, 0.24, 2.609281)
+[perf] HIGH /root/Main/BlenderSetLoader/BrindlewatchSet/VIS_HutBanner center=(-12.52746, 10.56815, -3.35) size=(1.047922, 0.059999, 1.304277)
+[perf] HIGH /root/Main/BlenderSetLoader/BrindlewatchSet/COL_HutDoor_001 center=(9.69274, 10.37453, -1.12) size=(1.909794, 0.219999, 2.422505)
+[perf] HIGH /root/Main/BlenderSetLoader/BrindlewatchSet/COL_HutDoorLintel_001 center=(9.684288, 10.39265, -2.32) size=(1.399281, 0.280001, 0.780158)
+[perf] HIGH /root/Main/BlenderSetLoader/BrindlewatchSet/COL_HutWindowL_001 center=(8.448559, 9.375072, -1.93) size=(0.652645, 0.18, 0.671571)
+[perf] HIGH /root/Main/BlenderSetLoader/BrindlewatchSet/COL_HutWindowR_001 center=(11.25811, 10.68519, -1.93) size=(0.884253, 0.18, 0.880316)
+[perf] HIGH /root/Main/BlenderSetLoader/BrindlewatchSet/COL_HutBeamL_001 center=(7.825551, 8.841815, -1.55) size=(0.445768, 0.24, 2.609281)
+[perf] HIGH /root/Main/BlenderSetLoader/BrindlewatchSet/COL_HutBeamR_001 center=(12.06707, 10.81967, -1.55) size=(1.994041, 0.24, 1.994041)
+[perf] HIGH /root/Main/BlenderSetLoader/BrindlewatchSet/VIS_HutBanner_001 center=(7.41588, 8.584579, -3.35) size=(1.047922, 0.059999, 1.304277)
+[perf] HIGH /root/Main/BlenderSetLoader/BrindlewatchSet/COL_HutDoor_002 center=(-8.690001, 20.33101, -1.12) size=(2.032628, 0.220001, 2.420615)
+[perf] HIGH /root/Main/BlenderSetLoader/BrindlewatchSet/COL_HutDoorLintel_002 center=(-8.68, 20.31369, -2.32) size=(1.354397, 0.279999, 0.885885)
+[perf] HIGH /root/Main/BlenderSetLoader/BrindlewatchSet/COL_HutWindowL_002 center=(-7.537661, 21.4351, -1.93) size=(0.641958, 0.18, 0.661248)
+[perf] HIGH /root/Main/BlenderSetLoader/BrindlewatchSet/COL_HutWindowR_002 center=(-10.22234, 19.8851, -1.93) size=(0.8713, 0.18, 0.864938)
+[perf] HIGH /root/Main/BlenderSetLoader/BrindlewatchSet/COL_HutBeamL_002 center=(-6.9635, 22.02063, -1.55) size=(0.668143, 0.240002, 2.598703)
+[perf] HIGH /root/Main/BlenderSetLoader/BrindlewatchSet/COL_HutBeamR_002 center=(-11.0165, 19.68063, -1.55) size=(2.133129, 0.240002, 1.839777)
+[perf] HIGH /root/Main/BlenderSetLoader/BrindlewatchSet/COL_HutChimney_002 center=(-11.70868, 22.47952, -4.45) size=(1.504257, 0.639999, 1.965448)
+[perf] HIGH /root/Main/BlenderSetLoader/BrindlewatchSet/VIS_HutBanner_002 center=(-6.577808, 22.31259, -3.35) size=(1.111936, 0.060001, 1.305929)
+[perf] HIGH /root/Main/BlenderSetLoader/BrindlewatchSet/COL_HutDoor_003 center=(9.09, 20.53101, -1.12) size=(2.032627, 0.220001, 2.420615)
+[perf] HIGH /root/Main/BlenderSetLoader/BrindlewatchSet/COL_HutDoorLintel_003 center=(9.08, 20.51369, -2.32) size=(1.354397, 0.279999, 0.885885)
+[perf] HIGH /root/Main/BlenderSetLoader/BrindlewatchSet/COL_HutWindowL_003 center=(10.62234, 20.0851, -1.93) size=(0.8713, 0.18, 0.864938)
+[perf] HIGH /root/Main/BlenderSetLoader/BrindlewatchSet/COL_HutWindowR_003 center=(7.93766, 21.6351, -1.93) size=(0.641958, 0.18, 0.661248)
+[perf] HIGH /root/Main/BlenderSetLoader/BrindlewatchSet/COL_HutBeamL_003 center=(11.4165, 19.88063, -1.55) size=(2.133129, 0.240002, 1.839777)
+[perf] HIGH /root/Main/BlenderSetLoader/BrindlewatchSet/COL_HutBeamR_003 center=(7.3635, 22.22063, -1.55) size=(0.668143, 0.240002, 2.598703)
+[perf] HIGH /root/Main/BlenderSetLoader/BrindlewatchSet/COL_HutChimney_003 center=(9.44132, 24.21952, -4.45) size=(1.504257, 0.639999, 1.965448)
+[perf] HIGH /root/Main/BlenderSetLoader/BrindlewatchSet/VIS_HutBanner_003 center=(11.86219, 19.69259, -3.35) size=(1.111937, 0.060001, 1.305929)
+[perf] HIGH /root/Main/BlenderSetLoader/BrindlewatchSet/COL_ForgeBase center=(-11.35, 15.0, -0.62) size=(1.26, 2.549999, 3.5)
+[perf] HIGH /root/Main/BlenderSetLoader/BrindlewatchSet/COL_ForgeTop center=(-11.35, 15.0, -1.32) size=(0.200001, 2.700001, 3.66)
+[perf] HIGH /root/Main/BlenderSetLoader/BrindlewatchSet/VIS_ForgeCoals center=(-11.15, 14.75, -1.44) size=(0.139999, 1.280001, 1.72)
+[perf] HIGH /root/Main/BlenderSetLoader/BrindlewatchSet/COL_Chimney center=(-12.08, 16.02, -2.08) size=(3.4, 1.02, 1.02)
+[perf] HIGH /root/Main/BlenderSetLoader/BrindlewatchSet/COL_ChimneyCap center=(-12.08, 16.02, -3.86) size=(0.24, 1.34, 1.34)
+[perf] HIGH /root/Main/BlenderSetLoader/BrindlewatchSet/COL_Canopy center=(-10.95, 15.0, -3.1) size=(0.200001, 3.400001, 4.5)
+[perf] HIGH /root/Main/BlenderSetLoader/BrindlewatchSet/COL_CanopyPost-1 center=(-9.599999, 17.0, -1.55) size=(3.1, 0.220001, 0.22)
+[perf] HIGH /root/Main/BlenderSetLoader/BrindlewatchSet/COL_CanopyPost1 center=(-9.599999, 13.0, -1.55) size=(3.1, 0.219999, 0.22)
+[perf] HIGH /root/Main/BlenderSetLoader/BrindlewatchSet/COL_AnvilStump center=(-9.08, 13.15, -0.31) size=(0.620001, 0.98, 0.98)
+[perf] HIGH /root/Main/BlenderSetLoader/BrindlewatchSet/COL_AnvilBase center=(-9.08, 13.15, -0.76) size=(0.299999, 0.4, 0.54)
+[perf] HIGH /root/Main/BlenderSetLoader/BrindlewatchSet/COL_AnvilTop center=(-9.08, 13.38, -0.98) size=(0.24, 0.459999, 1.2)
+[perf] HIGH /root/Main/BlenderSetLoader/BrindlewatchSet/COL_TemperBarrel center=(-9.1, 17.2, -0.46) size=(0.92, 0.880001, 0.88)
+[perf] HIGH /root/Main/BlenderSetLoader/BrindlewatchSet/VIS_TemperWater center=(-9.1, 17.2, -0.93) size=(0.040001, 0.66, 0.66)
+[perf] HIGH /root/Main/BlenderSetLoader/BrindlewatchSet/VIS_QuenchBlade center=(-9.1, 17.2, -1.38) size=(1.067793, 0.169998, 0.406493)
+[perf] HIGH /root/Main/BlenderSetLoader/BrindlewatchSet/COL_COL_FallenLog center=(0.0, 18.0, 0.66) size=(1.32, 1.286903, 13.0)
+[perf] screenshot D:/NiblitAIOS/repositories/niblit-hunt/proof/perf_village_1280x720.png
+[perf] glade shot player=(16.49744, 0.518755, -46.67437) monster=(2.106626, 0.538759, -54.75051) state=ATTACK hp=1112
+[perf] screenshot D:/NiblitAIOS/repositories/niblit-hunt/proof/perf_glade_combat_1280x720.png
+[perf] report D:/NiblitAIOS/repositories/niblit-hunt/proof/perf_report.json
+[perf] SUMMARY adapter="Radeon RX 580 Series" driver=vulkan resolution=1280x720 avg_fps=312.6 1pct_low=61.4 min_fps=5.1 max_fps=1745.2 frames=1880 msaa=OFF shadows=OFF
+[perf] shots=["D:/NiblitAIOS/repositories/niblit-hunt/proof/perf_village_1280x720.png", "D:/NiblitAIOS/repositories/niblit-hunt/proof/perf_glade_combat_1280x720.png"]
+[perf] RESULT ok

@@ -1,0 +1,125 @@
+{
+	"equipped_armor": "trailhand_garb",
+	"equipped_weapon": "mirecleaver_plus",
+	"inventory": {
+		"bramble_hide": 1,
+		"crest_ember": 0,
+		"gladebone_shard": 2,
+		"herb_poultice": 2,
+		"lodge_token": 0,
+		"lull_pod": 2,
+		"snare_trap": 1,
+		"whetstone": 2
+	},
+	"last_result": {
+		"mode": "slay",
+		"monster": "brambletusk",
+		"quest_id": "brambletusk_hunt"
+	},
+	"marks": 250,
+	"monster": {
+		"adapt": {
+			"aggression": 0.4628125,
+			"battles": 0,
+			"combo_chain": 2,
+			"dodge_streak": 0,
+			"feint_chance": 0.08,
+			"hit_streak": 0,
+			"lag_chance": 0.05,
+			"last_player_weapon": "mirecleaver",
+			"player_attacks": 14,
+			"player_dodges": 0,
+			"player_hits": 2,
+			"player_misses": 14,
+			"player_parries": 0,
+			"preferred_range": "mid",
+			"recent_outcomes": [
+				0,
+				0,
+				0,
+				0,
+				0,
+				0,
+				0,
+				0,
+				0,
+				0,
+				1,
+				1
+			]
+		},
+		"captured": false,
+		"carves_left": 0,
+		"dead": true,
+		"deathblow_done": false,
+		"enraged": true,
+		"hp": 0.0,
+		"max_hp": 1250.0,
+		"pods_applied": 0,
+		"posture": 55.027,
+		"posture_broken": false,
+		"state": 8,
+		"tail_broken": true,
+		"tail_hp": 0.0
+	},
+	"monster2": {
+		"adapt": {
+			"aggression": 0.5,
+			"battles": 0,
+			"combo_chain": 0,
+			"dodge_streak": 0,
+			"feint_chance": 0.12,
+			"hit_streak": 0,
+			"lag_chance": 0.1,
+			"last_player_weapon": "",
+			"player_attacks": 0,
+			"player_dodges": 0,
+			"player_hits": 0,
+			"player_misses": 0,
+			"player_parries": 0,
+			"preferred_range": "mid",
+			"recent_outcomes": []
+		},
+		"captured": false,
+		"carves_left": 3,
+		"dead": false,
+		"deathblow_done": false,
+		"enraged": false,
+		"hp": 900.0,
+		"max_hp": 900.0,
+		"pods_applied": 0,
+		"posture": 0.0,
+		"posture_broken": false,
+		"state": 0,
+		"tail_broken": false,
+		"tail_hp": 160.0
+	},
+	"owned_armors": [
+		"trailhand_garb"
+	],
+	"owned_weapons": [
+		"mirecleaver",
+		"thornhook_pair",
+		"mirecleaver_plus"
+	],
+	"player_hp": 75.5,
+	"player_pos": [
+		-8.06884765625,
+		0.0300753694027662,
+		14.7234048843384
+	],
+	"player_yaw": 2.87306427955627,
+	"quests": {
+		"brambletusk_hunt": "turned_in",
+		"thornback_hunt": "available"
+	},
+	"sharpness": {
+		"mirecleaver": 76.0,
+		"mirecleaver_plus": 150.0,
+		"thornhook_pair": 120.0
+	},
+	"supply_claimed": {
+		"brambletusk_hunt": true
+	},
+	"version": 1
+}

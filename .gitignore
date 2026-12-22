@@ -1,0 +1,9 @@
+# Godot import cache (regenerated on open)
+.godot/
+
+# Local editor/build leftovers
+*.tmp
+*.bak
+*.blend1
+.DS_Store
+Thumbs.db

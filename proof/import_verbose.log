@@ -1,0 +1,102 @@
+WorkerThreadPool: 8 threads, 6 max low-priority.
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+TextServer: Added interface "Dummy" (dummy)
+TextServer: Added interface "ICU / HarfBuzz / Graphite (Built-in)" (advanced)
+Using "default" pen tablet driver...
+
+TextServer: Primary interface set to: "ICU / HarfBuzz / Graphite (Built-in)" (advanced).
+TextureStreaming settings: enabled=0, budget_mb=512, min_lod=0, max_lod=3
+CORE API HASH: 1042805133
+EDITOR API HASH: 4070343878
+SceneTreeFTI: traversal method DEFAULT
+Loading resource: C:/Users/Riyaad/AppData/Roaming/Godot/editor_settings-4.8.tres remapped: C:/Users/Riyaad/AppData/Roaming/Godot/editor_settings-4.8.tres
+Completed load for: 'C:/Users/Riyaad/AppData/Roaming/Godot/editor_settings-4.8.tres' remapped 'C:/Users/Riyaad/AppData/Roaming/Godot/editor_settings-4.8.tres' at thread -1
+EditorSettings: Load OK!
+EditorTheme: Generating new theme for the config '3810048042'.
+EditorTheme: Generating new icons.
+EditorTheme: Generating new fonts.
+EditorTheme: Generating new styles.
+Loading resource: C:/Users/Riyaad/AppData/Local/Godot/editor_doc_cache-4.8.res remapped: C:/Users/Riyaad/AppData/Local/Godot/editor_doc_cache-4.8.res
+Loaded system CA certificates
+Completed load for: 'C:/Users/Riyaad/AppData/Local/Godot/editor_doc_cache-4.8.res' remapped 'C:/Users/Riyaad/AppData/Local/Godot/editor_doc_cache-4.8.res' at thread -1
+[   0% ] [90m[1mfirst_scan_filesystem[22m | Started Project initialization (5 steps)[39m[0m
+[   0% ] [90m[1mfirst_scan_filesystem[22m | Scanning file structure...[39m[0m
+[  16% ] [90m[1mfirst_scan_filesystem[22m | Loading global class names...[39m[0m
+[  33% ] [90m[1mfirst_scan_filesystem[22m | Verifying GDExtensions...[39m[0m
+[  50% ] [90m[1mfirst_scan_filesystem[22m | Creating autoload scripts...[39m[0m
+Loading resource: res://autoload/game_data.gd remapped: res://autoload/game_data.gd
+Completed load for: 'res://autoload/game_data.gd' remapped 'res://autoload/game_data.gd' at thread -1
+Loading resource: res://autoload/input_setup.gd remapped: res://autoload/input_setup.gd
+Completed load for: 'res://autoload/input_setup.gd' remapped 'res://autoload/input_setup.gd' at thread -1
+Loading resource: res://autoload/game_state.gd remapped: res://autoload/game_state.gd
+Completed load for: 'res://autoload/game_state.gd' remapped 'res://autoload/game_state.gd' at thread -1
+[  66% ] [90m[1mfirst_scan_filesystem[22m | Initializing plugins...[39m[0m
+[  83% ] [90m[1mfirst_scan_filesystem[22m | Starting file scan...[39m[0m
+[92m[ DONE ][39m [1mfirst_scan_filesystem[22m
+[0m
+[   0% ] [90m[1mupdate_scripts_classes[22m | Started Registering global classes... (6 steps)[39m[0m
+[   0% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  14% ] [90m[1mupdate_scripts_classes[22m | BrambletuskRig[39m[0m
+[  28% ] [90m[1mupdate_scripts_classes[22m | HunterController[39m[0m
+[  42% ] [90m[1mupdate_scripts_classes[22m | GameUI[39m[0m
+[  57% ] [90m[1mupdate_scripts_classes[22m | BlenderSet[39m[0m
+[  71% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[92m[ DONE ][39m [1mupdate_scripts_classes[22m
+[0m
+[   0% ] [90m[1m_update_scan_actions[22m | Started Scanning actions... (39 steps)[39m[0m
+[   0% ] [90m[1m_update_scan_actions[22m | sky_day_1k.hdr[39m[0m
+[   2% ] [90m[1m_update_scan_actions[22m | sky_dusk_1k.hdr[39m[0m
+[   5% ] [90m[1m_update_scan_actions[22m | sky_night_1k.hdr[39m[0m
+[   7% ] [90m[1m_update_scan_actions[22m | boulder_01_arm_1k.jpg[39m[0m
+[  10% ] [90m[1m_update_scan_actions[22m | boulder_01_diff_1k.jpg[39m[0m
+[  12% ] [90m[1m_update_scan_actions[22m | boulder_01_nor_gl_1k.jpg[39m[0m
+[  15% ] [90m[1m_update_scan_actions[22m | boulder_01_1k.gltf[39m[0m
+[  17% ] [90m[1m_update_scan_actions[22m | potted_plant_01_leaves_diff_1k.jpg[39m[0m
+[  20% ] [90m[1m_update_scan_actions[22m | potted_plant_01_leaves_nor_gl_1k.jpg[39m[0m
+[  22% ] [90m[1m_update_scan_actions[22m | potted_plant_01_leaves_rough_1k.jpg[39m[0m
+[  25% ] [90m[1m_update_scan_actions[22m | potted_plant_01_pot_diff_1k.jpg[39m[0m
+[  27% ] [90m[1m_update_scan_actions[22m | potted_plant_01_pot_nor_gl_1k.jpg[39m[0m
+[  30% ] [90m[1m_update_scan_actions[22m | potted_plant_01_pot_rough_1k.jpg[39m[0m
+[  32% ] [90m[1m_update_scan_actions[22m | potted_plant_01_1k.gltf[39m[0m
+[  35% ] [90m[1m_update_scan_actions[22m | rock_moss_set_01_diff_1k.jpg[39m[0m
+[  37% ] [90m[1m_update_scan_actions[22m | rock_moss_set_01_nor_gl_1k.jpg[39m[0m
+[  40% ] [90m[1m_update_scan_actions[22m | rock_moss_set_01_rough_1k.jpg[39m[0m
+[  42% ] [90m[1m_update_scan_actions[22m | rock_moss_set_01_1k.gltf[39m[0m
+[  45% ] [90m[1m_update_scan_actions[22m | tree_stump_01_arm_1k.jpg[39m[0m
+[  47% ] [90m[1m_update_scan_actions[22m | tree_stump_01_diff_1k.jpg[39m[0m
+[  50% ] [90m[1m_update_scan_actions[22m | tree_stump_01_nor_gl_1k.jpg[39m[0m
+[  52% ] [90m[1m_update_scan_actions[22m | tree_stump_01_1k.gltf[39m[0m
+[  55% ] [90m[1m_update_scan_actions[22m | aerial_grass_rock_Diffuse_1k.jpg[39m[0m
+[  57% ] [90m[1m_update_scan_actions[22m | aerial_grass_rock_nor_gl_1k.jpg[39m[0m
+[  60% ] [90m[1m_update_scan_actions[22m | bark_brown_02_Diffuse_1k.jpg[39m[0m
+[  62% ] [90m[1m_update_scan_actions[22m | bark_brown_02_nor_gl_1k.jpg[39m[0m
+[  65% ] [90m[1m_update_scan_actions[22m | brown_mud_leaves_01_Diffuse_1k.jpg[39m[0m
+[  67% ] [90m[1m_update_scan_actions[22m | brown_mud_leaves_01_nor_gl_1k.jpg[39m[0m
+[  70% ] [90m[1m_update_scan_actions[22m | brown_planks_05_Diffuse_1k.jpg[39m[0m
+[  72% ] [90m[1m_update_scan_actions[22m | brown_planks_05_nor_gl_1k.jpg[39m[0m
+[  75% ] [90m[1m_update_scan_actions[22m | cobblestone_floor_08_Diffuse_1k.jpg[39m[0m
+[  77% ] [90m[1m_update_scan_actions[22m | cobblestone_floor_08_nor_gl_1k.jpg[39m[0m
+[  80% ] [90m[1m_update_scan_actions[22m | sand_01_Diffuse_1k.jpg[39m[0m
+[  82% ] [90m[1m_update_scan_actions[22m | sand_01_nor_gl_1k.jpg[39m[0m
+[  85% ] [90m[1m_update_scan_actions[22m | brindlewatch_set.glb[39m[0m
+[  87% ] [90m[1m_update_scan_actions[22m | brindlewatch.blend[39m[0m
+[  90% ] [90m[1m_update_scan_actions[22m | blender_preview_small.jpg[39m[0m
+[  92% ] [90m[1m_update_scan_actions[22m | blender_preview_small.png[39m[0m
+[  95% ] [90m[1m_update_scan_actions[22m | blender_brindlewatch.png[39m[0m
+[92m[ DONE ][39m [1m_update_scan_actions[22m
+[0m
+ERROR: Blender path is invalid or not set, check your Editor Settings. Cannot configure blender path in headless mode.
+   at: query (modules/gltf/editor/editor_scene_importer_blend.cpp:552)
+[   0% ] [90m[1mloading_editor_layout[22m | Started Loading editor (5 steps)[39m[0m
+[   0% ] [90m[1mloading_editor_layout[22m | Loading editor layout...[39m[0m
+[  16% ] [90m[1mloading_editor_layout[22m | Loading docks...[39m[0m
+[92m[ DONE ][39m [1mloading_editor_layout[22m
+[0m
+Loading resource: res://scenes/main.tscn remapped: res://scenes/main.tscn
+Loading resource: res://scripts/main.gd remapped: res://scripts/main.gd
+Completed load for: 'res://scripts/main.gd' remapped 'res://scripts/main.gd' at thread -1
+Completed load for: 'res://scenes/main.tscn' remapped 'res://scenes/main.tscn' at thread -1
+Script docs haven't been properly loaded or regenerated, so don't save them to disk.
+XR: Clearing primary interface
+XR: Removed interface "Native mobile"
+XR: Removed interface "OpenXR"

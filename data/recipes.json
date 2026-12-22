@@ -1,0 +1,22 @@
+{
+  "recipes": {
+    "tempered_mirecleaver": {
+      "name": "Tempered Mirecleaver",
+      "type": "weapon",
+      "output": "mirecleaver_plus",
+      "requires_owned": "mirecleaver",
+      "marks": 500,
+      "materials": {"bramble_hide": 2, "gladebone_shard": 1, "crest_ember": 1},
+      "description": "Temper the Mirecleaver with Brambletusk hide and a Crest Ember. 35% more damage, 150 sharpness, and slower sharpness loss."
+    },
+    "bramblehide_mail": {
+      "name": "Bramblehide Mail",
+      "type": "armor",
+      "output": "bramblehide_mail",
+      "requires_owned": "",
+      "marks": 250,
+      "materials": {"bramble_hide": 1, "gladebone_shard": 1},
+      "description": "Layer Brambletusk hide over the trail garb. +30 max health and 12% less damage taken."
+    }
+  }
+}

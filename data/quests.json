@@ -1,0 +1,32 @@
+{
+  "quests": {
+    "brambletusk_hunt": {
+      "title": "The Brambletusk Menace",
+      "rank": "1 Star",
+      "monster": "brambletusk",
+      "zone": "Mossfang Glade",
+      "description": "A moss-backed brute has claimed Mossfang Glade. Its tusks are wrecking the trail and its crest burns at dusk. The lodge needs the glade safe again.",
+      "objective": "Slay or capture Brambletusk in Mossfang Glade",
+      "location_hint": "Leave Brindlewatch through the north gate and follow the old trail south.",
+      "reward_marks": 300,
+      "reward_items": {
+        "bramble_hide": 1,
+        "gladebone_shard": 1
+      }
+    },
+    "thornback_hunt": {
+      "title": "The Thornback Ambush",
+      "rank": "1 Star",
+      "monster": "thornback",
+      "zone": "Eastern Ridge",
+      "description": "A ridgeback ambusher stalks the eastern ridge. Its horns charge fast and its tail sweeps wide.",
+      "objective": "Slay or capture Thornback on the Eastern Ridge",
+      "location_hint": "Follow the eastern ridge past the glade.",
+      "reward_marks": 260,
+      "reward_items": {
+        "bramble_hide": 1,
+        "gladebone_shard": 1
+      }
+    }
+  }
+}

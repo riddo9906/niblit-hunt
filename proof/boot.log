@@ -1,0 +1,4 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[main] mode=play engine=4.8-stable (official) physics=Jolt Physics save_path=user://save_game.json
+[blender] set loaded: 138 static COL_ meshes, 138 trimesh colliders

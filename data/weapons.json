@@ -1,0 +1,74 @@
+{
+  "weapons": {
+    "mirecleaver": {
+      "name": "Mirecleaver",
+      "class": "greataxe",
+      "tier": 1,
+      "description": "A long-hafted bog-iron greataxe. Slow, wide sweeps, heavy commitment. Its Ridgebreaker Charge turns held breath into a long dash finisher with super armour.",
+      "reach": 3.3,
+      "damage_mult": 1.0,
+      "sharpness_max": 100,
+      "sharpness_cost": 2.0,
+      "move_speed_mult": 0.94,
+      "light_start": "l1",
+      "heavy_start": "h1",
+      "air_start": "a1",
+      "air_heavy_start": "ah1",
+      "launcher_move": "launch",
+      "special_move": "s1",
+      "trail_color": [0.55, 0.95, 0.8, 0.55],
+      "moves": {
+        "l1": {"name": "Reed Cut", "input": "light", "startup": 0.26, "active": 0.12, "recovery": 0.40, "chain_at": 0.45, "damage": 44, "lunge": 0.55, "stamina": 10, "hit_range": 3.3, "hit_arc": 140, "knockback": 2.2, "hitstop": 0.055, "shake": 0.35, "next_light": "l2", "next_heavy": "h1"},
+        "l2": {"name": "Backswing", "input": "light", "startup": 0.24, "active": 0.14, "recovery": 0.44, "chain_at": 0.45, "damage": 52, "lunge": 0.55, "stamina": 11, "hit_range": 3.3, "hit_arc": 175, "knockback": 2.6, "hitstop": 0.06, "shake": 0.42, "next_light": "l3", "next_heavy": "h2"},
+        "l3": {"name": "Rootsplitter", "input": "light", "startup": 0.34, "active": 0.16, "recovery": 0.60, "chain_at": 0.50, "damage": 78, "lunge": 0.85, "stamina": 14, "hit_range": 3.5, "hit_arc": 125, "knockback": 4.4, "hitstop": 0.09, "shake": 0.62, "next_light": "l1", "next_heavy": "h1"},
+        "h1": {"name": "High Guard", "input": "heavy", "startup": 0.46, "active": 0.16, "recovery": 0.55, "chain_at": 0.50, "damage": 82, "lunge": 0.60, "stamina": 18, "hit_range": 3.4, "hit_arc": 115, "knockback": 3.4, "hitstop": 0.09, "shake": 0.58, "next_light": "l2", "next_heavy": "h2"},
+        "h2": {"name": "Earthfall", "input": "heavy", "startup": 0.58, "active": 0.18, "recovery": 0.78, "chain_at": 0.55, "damage": 120, "lunge": 0.95, "stamina": 22, "hit_range": 3.7, "hit_arc": 105, "knockback": 5.2, "hitstop": 0.12, "shake": 0.85, "next_light": "l1", "next_heavy": ""},
+        "launch": {"name": "Rising Cut", "input": "launcher", "startup": 0.22, "active": 0.12, "recovery": 0.42, "chain_at": 0.40, "damage": 30, "lunge": 0.45, "stamina": 9, "hit_range": 3.0, "hit_arc": 110, "knockback": 1.5, "hitstop": 0.06, "shake": 0.35, "launch": 9.6, "posture": 14, "next_light": "a1", "next_heavy": "ah1"},
+        "a1": {"name": "Air Splitter", "input": "light", "startup": 0.15, "active": 0.12, "recovery": 0.30, "chain_at": 0.40, "damage": 36, "lunge": 0.55, "stamina": 7, "hit_range": 3.1, "hit_arc": 150, "knockback": 1.8, "hitstop": 0.05, "shake": 0.30, "next_light": "a2", "next_heavy": "ah1"},
+        "a2": {"name": "Air Backswing", "input": "light", "startup": 0.14, "active": 0.13, "recovery": 0.34, "chain_at": 0.42, "damage": 46, "lunge": 0.55, "stamina": 8, "hit_range": 3.1, "hit_arc": 190, "knockback": 2.2, "hitstop": 0.06, "shake": 0.38, "next_light": "a1", "next_heavy": "ah1"},
+        "ah1": {"name": "Skyfall", "input": "heavy", "startup": 0.30, "active": 0.15, "recovery": 0.40, "chain_at": 0.50, "damage": 70, "lunge": 0.50, "stamina": 15, "hit_range": 3.4, "hit_arc": 120, "knockback": 4.0, "hitstop": 0.10, "shake": 0.65, "slam_down": true, "posture": 10, "next_light": "l1", "next_heavy": "h1"},
+        "s1": {"name": "Ridgebreaker Charge", "input": "special", "type": "dash", "startup": 0.08, "active": 0.55, "recovery": 0.62, "charge_time": 1.30, "min_charge": 0.20, "dash_speed": 16.0, "damage_min": 90, "damage_max": 220, "hit_interval": 0.0, "stamina": 25, "hit_range": 2.9, "hit_arc": 150, "knockback": 7.0, "hitstop": 0.14, "shake": 1.0, "next_light": "l1", "next_heavy": "h1"}
+      }
+    },
+    "mirecleaver_plus": {
+      "extends": "mirecleaver",
+      "name": "Tempered Mirecleaver",
+      "tier": 2,
+      "description": "The Mirecleaver reforged with Brambletusk hide temper and a Crest Ember edge. Higher base damage, a deeper sharpness pool, and cheaper sharpness loss per hit.",
+      "damage_mult": 1.35,
+      "sharpness_max": 150,
+      "sharpness_cost": 1.6,
+      "trail_color": [1.0, 0.74, 0.32, 0.62]
+    },
+    "thornhook_pair": {
+      "name": "Thornhook Pair",
+      "class": "dual_blades",
+      "tier": 1,
+      "description": "Paired short hooked blades. Very fast chains with short reach. Riptalon Rush is a flurry dash finisher that strikes several times.",
+      "reach": 2.2,
+      "damage_mult": 1.0,
+      "sharpness_max": 120,
+      "sharpness_cost": 0.8,
+      "move_speed_mult": 1.05,
+      "light_start": "t1",
+      "heavy_start": "th1",
+      "air_start": "ta1",
+      "air_heavy_start": "tah1",
+      "launcher_move": "tlaunch",
+      "special_move": "ts1",
+      "trail_color": [1.0, 0.55, 0.34, 0.55],
+      "moves": {
+        "t1": {"name": "Hook Jab", "input": "light", "startup": 0.14, "active": 0.10, "recovery": 0.24, "chain_at": 0.35, "damage": 22, "lunge": 0.45, "stamina": 6, "hit_range": 2.2, "hit_arc": 120, "knockback": 1.0, "hitstop": 0.04, "shake": 0.20, "next_light": "t2", "next_heavy": "th1"},
+        "t2": {"name": "Cross Rake", "input": "light", "startup": 0.13, "active": 0.10, "recovery": 0.24, "chain_at": 0.35, "damage": 24, "lunge": 0.45, "stamina": 6, "hit_range": 2.2, "hit_arc": 145, "knockback": 1.1, "hitstop": 0.04, "shake": 0.20, "next_light": "t3", "next_heavy": "th2"},
+        "t3": {"name": "Rising Hook", "input": "light", "startup": 0.19, "active": 0.12, "recovery": 0.36, "chain_at": 0.40, "damage": 36, "lunge": 0.65, "stamina": 9, "hit_range": 2.3, "hit_arc": 130, "knockback": 2.2, "hitstop": 0.06, "shake": 0.35, "next_light": "t1", "next_heavy": "th1"},
+        "th1": {"name": "Twin Cleave", "input": "heavy", "startup": 0.28, "active": 0.14, "recovery": 0.36, "chain_at": 0.40, "damage": 40, "lunge": 0.55, "stamina": 12, "hit_range": 2.3, "hit_arc": 155, "knockback": 1.8, "hitstop": 0.06, "shake": 0.35, "next_light": "t2", "next_heavy": "th2"},
+        "th2": {"name": "Whirlfang", "input": "heavy", "startup": 0.36, "active": 0.16, "recovery": 0.54, "chain_at": 0.50, "damage": 58, "lunge": 0.70, "stamina": 16, "hit_range": 2.5, "hit_arc": 360, "knockback": 3.0, "hitstop": 0.08, "shake": 0.55, "next_light": "t1", "next_heavy": ""},
+        "tlaunch": {"name": "Rising Fang", "input": "launcher", "startup": 0.14, "active": 0.10, "recovery": 0.28, "chain_at": 0.35, "damage": 20, "lunge": 0.40, "stamina": 6, "hit_range": 2.3, "hit_arc": 120, "knockback": 0.8, "hitstop": 0.04, "shake": 0.22, "launch": 8.2, "posture": 10, "next_light": "ta1", "next_heavy": "tah1"},
+        "ta1": {"name": "Air Rake", "input": "light", "startup": 0.10, "active": 0.09, "recovery": 0.22, "chain_at": 0.35, "damage": 18, "lunge": 0.40, "stamina": 5, "hit_range": 2.3, "hit_arc": 150, "knockback": 0.8, "hitstop": 0.035, "shake": 0.20, "next_light": "ta2", "next_heavy": "tah1"},
+        "ta2": {"name": "Air Hook", "input": "light", "startup": 0.10, "active": 0.09, "recovery": 0.24, "chain_at": 0.36, "damage": 22, "lunge": 0.40, "stamina": 5, "hit_range": 2.3, "hit_arc": 180, "knockback": 1.0, "hitstop": 0.04, "shake": 0.24, "next_light": "ta1", "next_heavy": "tah1"},
+        "tah1": {"name": "Twin Skyfall", "input": "heavy", "startup": 0.24, "active": 0.12, "recovery": 0.34, "chain_at": 0.45, "damage": 40, "lunge": 0.45, "stamina": 10, "hit_range": 2.5, "hit_arc": 360, "knockback": 2.4, "hitstop": 0.07, "shake": 0.45, "slam_down": true, "posture": 8, "next_light": "t1", "next_heavy": "th1"},
+        "ts1": {"name": "Riptalon Rush", "input": "special", "type": "dash", "startup": 0.06, "active": 0.50, "recovery": 0.46, "charge_time": 0.90, "min_charge": 0.20, "dash_speed": 13.0, "damage_min": 24, "damage_max": 44, "hit_interval": 0.12, "stamina": 20, "hit_range": 2.3, "hit_arc": 170, "knockback": 1.6, "hitstop": 0.035, "shake": 0.35, "next_light": "t1", "next_heavy": "th1"}
+      }
+    }
+  }
+}

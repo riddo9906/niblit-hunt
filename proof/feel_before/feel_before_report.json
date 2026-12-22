@@ -1,0 +1,21 @@
+{
+  "fov_lock": 72.0,
+  "fov_sprint": 72.68,
+  "fov_walk_target": 66.0,
+  "hitstop_heavy": 0.0,
+  "hitstop_launcher": 0.06,
+  "launcher_air_time": 0.63,
+  "launcher_apex": 1.58,
+  "shots": [
+    "D:/NiblitAIOS/repositories/niblit-hunt/proof/feel_before/feel_before_sprint_fov.png",
+    "D:/NiblitAIOS/repositories/niblit-hunt/proof/feel_before/feel_before_lock_fov.png",
+    "D:/NiblitAIOS/repositories/niblit-hunt/proof/feel_before/feel_before_launcher_air.png",
+    "D:/NiblitAIOS/repositories/niblit-hunt/proof/feel_before/feel_before_telegraph_slam.png"
+  ],
+  "sprint_speed": 7.8,
+  "tag": "feel_before",
+  "telegraph": {
+    "crest_slam": 0.48,
+    "tusk_lunge": 0.37
+  }
+}

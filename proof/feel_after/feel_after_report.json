@@ -1,0 +1,34 @@
+{
+  "art_slots": 1,
+  "fov_lock": 71.5,
+  "fov_sprint": 73.81,
+  "fov_walk_target": 66.0,
+  "hitstop_heavy": 0.103,
+  "hitstop_launcher": 0.052,
+  "hud_art_text": "ARTS 1 READY",
+  "hud_style_text": "AERIAL D",
+  "launch_force": 9.6,
+  "launcher_air_time": 0.97,
+  "launcher_apex": 2.79,
+  "mount_gauge_at_end": 0.0,
+  "mount_started": true,
+  "mount_windows_hit": 5,
+  "rage_telegraph_mult": 0.86,
+  "shots": [
+    "D:/NiblitAIOS/repositories/niblit-hunt/proof/feel_after/feel_after_sprint_fov.png",
+    "D:/NiblitAIOS/repositories/niblit-hunt/proof/feel_after/feel_after_lock_fov.png",
+    "D:/NiblitAIOS/repositories/niblit-hunt/proof/feel_after/feel_after_launcher_air.png",
+    "D:/NiblitAIOS/repositories/niblit-hunt/proof/feel_after/feel_after_telegraph_slam.png",
+    "D:/NiblitAIOS/repositories/niblit-hunt/proof/feel_after/feel_after_style_aerial_hud.png",
+    "D:/NiblitAIOS/repositories/niblit-hunt/proof/feel_after/feel_after_mount_gauge.png",
+    "D:/NiblitAIOS/repositories/niblit-hunt/proof/feel_after/feel_after_mount_takedown.png"
+  ],
+  "sprint_speed": 7.8,
+  "style": "Aerial",
+  "tag": "feel_after",
+  "telegraph": {
+    "crest_slam": 1.04,
+    "tusk_lunge": 0.84
+  },
+  "telegraph_phase_at_shot": "telegraph"
+}

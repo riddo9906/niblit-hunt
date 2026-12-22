@@ -1,0 +1,29 @@
+{
+  "adapter": "Radeon RX 580 Series",
+  "api": "vulkan",
+  "avg_fps": 222.7,
+  "avg_frame_ms": 4.0,
+  "directional_shadows": "off",
+  "driver": "vulkan",
+  "engine": "4.8-stable (official)",
+  "frame_count": 1083,
+  "max_fps": 1285.3,
+  "median_fps": 243.6,
+  "method": "forward_plus",
+  "min_fps": 26.0,
+  "msaa_3d": "off",
+  "note": "Sampled during real input combat in Mossfang Glade after a 2.5 s warm-up; vsync disabled.",
+  "one_percent_low_fps": 83.1,
+  "physics": "Jolt Physics",
+  "resolution": "1280x720",
+  "sample_seconds": 8.0,
+  "scene": "Brindlewatch + Mossfang Glade, combat load",
+  "screenshots": [
+    "D:/NiblitAIOS/repositories/niblit-hunt/proof/hybrid_check/perf_village_1280x720.png",
+    "D:/NiblitAIOS/repositories/niblit-hunt/proof/hybrid_check/perf_glade_combat_1280x720.png"
+  ],
+  "vendor": "AMD",
+  "viewport": "(1280.0, 720.0)",
+  "vsync": "disabled",
+  "window": "(1280, 720)"
+}

@@ -1,0 +1,22 @@
+{
+  "items": {
+    "herb_poultice": {"name": "Herb Poultice", "kind": "heal", "heal": 48, "use_time": 1.25, "description": "Chewed glade herbs in a leaf wrap. Restores 48 health after a 1.25 s channel."},
+    "whetstone": {"name": "Whetstone", "kind": "sharpen", "use_time": 2.00, "description": "A river grit stone. Restores all weapon sharpness after a 2.0 s channel."},
+    "snare_trap": {"name": "Snare Trap", "kind": "trap", "description": "A spring-loop snare. Snaps shut on a limping Brambletusk and holds it for a few seconds."},
+    "lull_pod": {"name": "Lull Pod", "kind": "capture", "description": "A drowsy spore pod. Two pods capture a Brambletusk held in a Snare Trap."},
+    "bramble_hide": {"name": "Brambletusk Hide", "kind": "material", "description": "Thick moss-backed hide. Used in tempering and armour."},
+    "gladebone_shard": {"name": "Gladebone Shard", "kind": "material", "description": "Dense bone from a Brambletusk. A smithy tempering staple."},
+    "crest_ember": {"name": "Crest Ember", "kind": "material", "description": "A warm amber crystal from the creature's crest or tail. One is needed to temper the Mirecleaver."},
+    "lodge_token": {"name": "Lodge Token", "kind": "material", "description": "A stamped brass token paid for completed hunt contracts."}
+  },
+  "armor": {
+    "trailhand_garb": {"name": "Trailhand Garb", "defense": 0.0, "bonus_health": 0, "description": "Sturdy teal cloth and brass caps. No bonus."},
+    "bramblehide_mail": {"name": "Bramblehide Mail", "defense": 0.12, "bonus_health": 30, "description": "Layered Brambletusk hide. +30 max health and 12% damage reduction."}
+  },
+  "supplies": {
+    "herb_poultice": 3,
+    "whetstone": 2,
+    "snare_trap": 1,
+    "lull_pod": 2
+  }
+}
