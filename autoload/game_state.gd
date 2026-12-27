@@ -41,6 +41,8 @@ func new_game() -> void:
 	inventory = {}
 	for id in GameData.items:
 		inventory[id] = 0
+	if inventory.has("potion"):
+		inventory["potion"] = 3
 	marks = STARTING_MARKS
 	owned_weapons = ["mirecleaver", "thornhook_pair"]
 	equipped_weapon = "mirecleaver"

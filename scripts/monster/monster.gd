@@ -10,6 +10,9 @@ signal state_changed(new_state: int, old_state: int)
 signal health_changed(hp: float, max_hp: float)
 signal attack_started(attack_id: String)
 signal enraged_started(pos: Vector3)
+signal control_mode_changed(new_mode: int, old_mode: int)
+
+enum ControlMode { AI, MANUAL, AGENT }
 
 const S_ROAM := 0
 const S_NOTICE := 1
@@ -33,6 +36,11 @@ var target_player: Node3D
 var interact_radius := 4.0
 var home_point := Vector3(0.0, 0.05, -64.0)
 var den_point := Vector3(14.0, 0.05, -80.5)
+
+var control_mode: int = ControlMode.AI
+var manual_move_dir := Vector3.ZERO
+var manual_facing_dir := Vector3.ZERO
+var manual_move_speed := 6.5
 
 var state: int = S_ROAM
 var state_t := 0.0
@@ -112,6 +120,7 @@ var adapt := {
 
 func _ready() -> void:
 	add_to_group("monsters")
+	add_to_group("monster")
 	data = GameData.get_monster(monster_id)
 	max_hp = float(data.get("max_hp", 1250.0))
 	hp = max_hp
@@ -186,6 +195,50 @@ func is_alive() -> bool:
 
 func is_targetable() -> bool:
 	return is_alive() and hp > 0.0
+
+
+func set_control_mode(mode: int) -> void:
+	var clamped := clampi(mode, ControlMode.AI, ControlMode.AGENT)
+	if clamped == control_mode:
+		return
+	var old_mode := control_mode
+	control_mode = clamped
+	if control_mode == ControlMode.AI:
+		manual_move_dir = Vector3.ZERO
+		manual_facing_dir = Vector3.ZERO
+	control_mode_changed.emit(control_mode, old_mode)
+
+
+func get_available_attacks() -> Array[String]:
+	var attacks: Dictionary = data.get("attacks", {})
+	var ids: Array[String] = []
+	for k in attacks.keys():
+		ids.append(String(k))
+	ids.sort()
+	return ids
+
+
+func set_manual_move(move_vec, facing_dir: Vector3 = Vector3.ZERO) -> void:
+	var flat := Vector3.ZERO
+	if move_vec is Vector2:
+		flat = Vector3(move_vec.x, 0.0, move_vec.y)
+	elif move_vec is Vector3:
+		flat = Vector3(move_vec.x, 0.0, move_vec.z)
+	if flat.length() > 1.0:
+		flat = flat.normalized()
+	manual_move_dir = flat
+	var flat_face := Vector3(facing_dir.x, 0.0, facing_dir.z)
+	manual_facing_dir = flat_face.normalized() if flat_face.length() > 0.01 else Vector3.ZERO
+
+
+func trigger_attack(attack_id: String) -> bool:
+	if not is_alive() or mounted or state in [S_TRAPPED, S_CAPTURED, S_DEAD, S_STAGGER]:
+		return false
+	var attacks: Dictionary = data.get("attacks", {})
+	if not attacks.has(attack_id):
+		return false
+	_start_attack(attack_id)
+	return true
 
 
 func apply_hitstop(t: float) -> void:
@@ -350,6 +403,25 @@ func _finalize(delta: float) -> void:
 	velocity.z += knockback_vel.z
 	knockback_vel = knockback_vel.move_toward(Vector3.ZERO, 8.0 * delta)
 	move_and_slide()
+	_ground_rig_to_floor(delta)
+
+
+func _ground_rig_to_floor(delta: float) -> void:
+	if rig == null or mounted or launch_vel > 0.0:
+		return
+	var space := get_world_3d().direct_space_state
+	if space == null:
+		return
+	var from := global_position + Vector3(0.0, 0.6, 0.0)
+	var to := global_position + Vector3(0.0, -1.4, 0.0)
+	var query := PhysicsRayQueryParameters3D.create(from, to)
+	query.exclude = [get_rid()]
+	var hit := space.intersect_ray(query)
+	if not hit.is_empty():
+		var target_y := float(hit.position.y) - global_position.y
+		rig.position.y = lerpf(rig.position.y, clampf(target_y, -0.45, 0.35), minf(1.0, 14.0 * delta))
+	else:
+		rig.position.y = lerpf(rig.position.y, 0.0, minf(1.0, 10.0 * delta))
 
 
 # ------------------------------------------------------------- main physics
@@ -379,6 +451,10 @@ func _physics_process(delta: float) -> void:
 		_finalize(delta)
 		return
 
+	if control_mode != ControlMode.AI and state in [S_ROAM, S_NOTICE, S_CHASE]:
+		_state_manual_move(delta)
+		return
+
 	match state:
 		S_ROAM:
 			_state_roam(delta)
@@ -398,6 +474,24 @@ func _physics_process(delta: float) -> void:
 			_state_captured(delta)
 		S_DEAD:
 			_state_dead(delta)
+
+
+func _state_manual_move(delta: float) -> void:
+	var move_len := manual_move_dir.length()
+	if move_len > 0.01:
+		var spd := manual_move_speed * (1.15 if enraged else 1.0)
+		velocity.x = manual_move_dir.x * spd
+		velocity.z = manual_move_dir.z * spd
+		var face := manual_facing_dir if manual_facing_dir.length() > 0.01 else manual_move_dir
+		_face_dir(face, delta, 1.35)
+		rig.play("walk", 1.1)
+	else:
+		velocity.x = move_toward(velocity.x, 0.0, 18.0 * delta)
+		velocity.z = move_toward(velocity.z, 0.0, 18.0 * delta)
+		if manual_facing_dir.length() > 0.01:
+			_face_dir(manual_facing_dir, delta, 1.35)
+		rig.play("idle", 1.0)
+	_finalize(delta)
 
 
 # --------------------------------------------------------------------- ROAM
@@ -838,10 +932,13 @@ func take_hit(part: String, raw_damage: float, _hit_pos: Vector3, hit_dir: Vecto
 			_break_tail()
 			part_broken_now = true
 
-	var flat_dir := Vector3(hit_dir.x, 0.0, hit_dir.z)
+	var blade_vel: Vector3 = move.get("blade_vel", Vector3.ZERO)
+	var flinch_src := blade_vel if blade_vel.length() > 0.05 else hit_dir
+	var flat_dir := Vector3(flinch_src.x, 0.0, flinch_src.z)
 	if flat_dir.length() > 0.01:
 		flat_dir = flat_dir.normalized()
-	knockback_vel += flat_dir * float(move.get("knockback", 1.0)) * 1.1
+	var flinch_impulse := float(move.get("knockback", 1.0)) * 1.25
+	knockback_vel += flat_dir * flinch_impulse
 
 	var is_dash := String(move.get("type", "")) == "dash"
 	stagger_buildup += raw_damage * (1.45 if part == "head" else 1.0) * (1.25 if is_dash else 1.0) * (1.3 if part == "tail" else 1.0)

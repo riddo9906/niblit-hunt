@@ -308,7 +308,7 @@ func _dust_puff(pos: Vector3, color: Color, count: int, size: float) -> void:
 
 # ------------------------------------------------------------- public effects
 
-func spawn_hit(pos: Vector3, part: String, amount: int, killed: bool, enraged: bool) -> void:
+func spawn_hit(pos: Vector3, part: String, amount: int, killed: bool, enraged: bool, hit_normal: Vector3 = Vector3.UP) -> void:
 	_ensure_assets()
 	var col := Color(1.0, 0.80, 0.42)
 	if part == "head":
@@ -320,8 +320,10 @@ func spawn_hit(pos: Vector3, part: String, amount: int, killed: bool, enraged: b
 		count += 6
 	if killed:
 		count += 12
-	var sparks := _make_burst(count, 0.42, _star_tex, col, true, 3.0, 11.0, Vector3(0.0, -8.0, 0.0), 0.55, 1.5, 180.0, Vector3.UP, Vector2(0.17, 0.17), 2.2)
+	var spark_dir := hit_normal.normalized() if hit_normal.length() > 0.01 else Vector3.UP
+	var sparks := _make_burst(count, 0.42, _star_tex, col, true, 3.0, 11.0, Vector3(0.0, -8.0, 0.0), 0.55, 1.5, 65.0, spark_dir, Vector2(0.17, 0.17), 2.2)
 	_launch(sparks, pos, 0.42)
+	_dust_puff(pos, Color(0.55, 0.48, 0.40, 0.6), 4, 0.45)
 	_flash_sprite(pos, col, 1.5 if not killed else 2.6, 0.18)
 	_flash_light(pos, col, 6.0 if not killed else 9.0, 0.20)
 	_ring(pos, col, 0.45, 1.7 if not killed else 3.2, 0.28, false)

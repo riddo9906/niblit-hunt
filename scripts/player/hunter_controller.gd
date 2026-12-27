@@ -285,9 +285,68 @@ func _attack_active_complete() -> bool:
 	return state_t >= float(current_move.get("startup", 0.2)) + float(current_move.get("active", 0.1))
 
 
+var first_person_attack_cam := false
+var agent_move_override := Vector2.ZERO
+var _agent_move_timer := 0.0
+
 func _sync_camera_mode() -> void:
 	if camera_rig != null and camera_rig.has_method("set_first_person"):
-		camera_rig.set_first_person(state == S_ATTACK or state == S_SPECIAL_CHARGE)
+		camera_rig.set_first_person(first_person_attack_cam and (state == S_ATTACK or state == S_SPECIAL_CHARGE))
+
+func set_first_person_attack_cam(enabled: bool) -> void:
+	first_person_attack_cam = enabled
+	_sync_camera_mode()
+
+func set_agent_move(move_vec: Vector2) -> void:
+	agent_move_override = move_vec.limit_length(1.0)
+	_agent_move_timer = 0.25
+
+func trigger_agent_attack(attack_id: String) -> bool:
+	var def := GameData.get_weapon(GameState.equipped_weapon)
+	var moves: Dictionary = def.get("moves", {})
+	if not moves.has(attack_id):
+		return false
+	if not (state == S_FREE or (state == S_ATTACK and _attack_active_complete())):
+		return false
+	var move: Dictionary = moves[attack_id]
+	state = S_ATTACK
+	state_t = 0.0
+	current_move_id = attack_id
+	current_move = move
+	combo_queued = ""
+	_active_hit_timer = 0.0
+	_attack_forward = _desired_attack_dir()
+	_face_dir(_attack_forward)
+	attack_started.emit(current_move_id, String(move.get("name", current_move_id)))
+	return true
+
+
+func trigger_agent_dodge(dir: Vector2 = Vector2.ZERO) -> bool:
+	if state != S_FREE and state != S_ATTACK:
+		return false
+	var move_dir := Vector3.ZERO
+	if dir.length_squared() > 0.0001:
+		move_dir = Vector3(dir.x, 0.0, dir.y).normalized()
+	return _try_dodge(move_dir)
+
+
+func trigger_agent_jump() -> bool:
+	if state != S_FREE:
+		return false
+	return _try_jump()
+
+
+func trigger_agent_tackle() -> bool:
+	if state != S_FREE and state != S_ATTACK:
+		return false
+	return _try_tackle()
+
+
+func trigger_agent_heal() -> bool:
+	if state != S_FREE:
+		return false
+	_begin_item("potion")
+	return state == S_ITEM
 
 
 func is_alive() -> bool:
@@ -762,6 +821,10 @@ func _state_free(delta: float) -> void:
 			return
 
 	var move_dir := _movement_dir()
+	if _agent_move_timer > 0.0:
+		_agent_move_timer = maxf(0.0, _agent_move_timer - delta)
+		if agent_move_override.length_squared() > 0.0001:
+			move_dir = Vector3(agent_move_override.x, 0.0, agent_move_override.y).normalized()
 
 	# Coyote time and jump buffer.
 	var on_floor := is_on_floor()
@@ -1377,7 +1440,25 @@ func _do_hit_check(move: Dictionary, is_dash: bool) -> void:
 	for mid in best_by_monster:
 		var entry: Dictionary = best_by_monster[mid]
 		var monster = entry["monster"]
-		var result: Dictionary = monster.take_hit(entry["part"], raw, entry["pos"], forward, move)
+		var hit_pos: Vector3 = entry["pos"]
+		var hit_normal := (global_position - hit_pos)
+		hit_normal.y = 0.0
+		if hit_normal.length_squared() > 0.0001:
+			hit_normal = hit_normal.normalized()
+		else:
+			hit_normal = -forward
+		# Compute swept blade velocity along the swing arc so directional flinch matches the cut vector.
+		var move_id_str := current_move_id
+		var swing_sgn := 1.0 if (move_id_str.ends_with("1") or move_id_str.ends_with("3") or move_id_str.ends_with("s1")) else -1.0
+		var swing_tan := Vector3(-forward.z, 0.0, forward.x) * swing_sgn
+		var blade_speed := 10.5 if String(move.get("input", "")) == "heavy" else 7.5
+		if is_dash:
+			blade_speed = 13.0
+		var blade_vel := (forward * 0.45 + swing_tan * 0.85).normalized() * blade_speed + Vector3(0.0, 1.5 if float(move.get("launch", 0.0)) > 0.0 else 0.0, 0.0)
+		var hit_move := move.duplicate()
+		hit_move["blade_vel"] = blade_vel
+		hit_move["hit_normal"] = hit_normal
+		var result: Dictionary = monster.take_hit(entry["part"], raw, hit_pos, forward, hit_move)
 		if not bool(result.get("hit", false)):
 			continue
 		var dmg := int(result.get("damage", 0))
@@ -1401,7 +1482,10 @@ func _do_hit_check(move: Dictionary, is_dash: bool) -> void:
 		var cost := float(def.get("sharpness_cost", 1.0))
 		GameState.consume_sharpness(cost)
 		special_cd = maxf(0.0, special_cd - SPECIAL_HIT_REFUND)
-		hit_landed.emit(entry["pos"], dmg, part, zone_mult, killed, enraged)
+		var vfx_nodes := get_tree().get_nodes_in_group("vfx")
+		if not vfx_nodes.is_empty() and is_instance_valid(vfx_nodes[0]) and vfx_nodes[0].has_method("spawn_hit"):
+			vfx_nodes[0].spawn_hit(hit_pos, dmg, part, zone_mult, hit_normal)
+		hit_landed.emit(hit_pos, dmg, part, zone_mult, killed, enraged)
 		# An air hit on a weak point drives the hunter onto the monster.
 		if not is_on_floor() and zone_mult >= 1.5 and monster.has_method("can_be_mounted") and monster.can_be_mounted():
 			if _start_mount(monster, part):

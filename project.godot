@@ -21,6 +21,7 @@ boot_splash/show_image=false
 GameData="*res://autoload/game_data.gd"
 InputSetup="*res://autoload/input_setup.gd"
 GameState="*res://autoload/game_state.gd"
+AgentUDPBridge="*res://scripts/dev/agent_udp_bridge.gd"
 
 [display]
 

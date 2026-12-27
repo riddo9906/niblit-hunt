@@ -877,6 +877,15 @@ func open_pause() -> void:
 	_add_button(box, "Save Game", _on_pause_save, false, false, 520.0)
 	_add_button(box, "Load Last Save", _on_pause_load, false, false, 520.0)
 	_add_button(box, "Controls", _on_pause_controls, false, false, 520.0)
+	var fp_toggle := CheckButton.new()
+	fp_toggle.text = "First-Person Attack Camera"
+	fp_toggle.button_pressed = player != null and is_instance_valid(player) and player.first_person_attack_cam
+	fp_toggle.custom_minimum_size = Vector2(520.0, 44.0)
+	fp_toggle.focus_mode = Control.FOCUS_ALL
+	_style_button(fp_toggle, false)
+	fp_toggle.toggled.connect(_on_toggle_first_person_attack_cam)
+	box.add_child(fp_toggle)
+	_focusables.append(fp_toggle)
 	_add_button(box, "Quit to Desktop", _on_pause_quit, false, false, 520.0)
 	var note := _label(_pause_note, 15, MUTED, 0)
 	note.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
@@ -884,6 +893,11 @@ func open_pause() -> void:
 	box.add_child(note)
 	_with_close_button("Close")
 	_present_modal()
+
+
+func _on_toggle_first_person_attack_cam(enabled: bool) -> void:
+	if player != null and is_instance_valid(player) and player.has_method("set_first_person_attack_cam"):
+		player.set_first_person_attack_cam(enabled)
 
 
 func _on_pause_save() -> void:

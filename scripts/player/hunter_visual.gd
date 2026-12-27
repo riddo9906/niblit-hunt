@@ -539,7 +539,7 @@ func _apply_hunter_details(delta: float, state: int) -> void:
 		var flutter := sin(_time * (3.0 + float(i) * 0.4) + float(i) * 0.8) * (0.035 + sn * 0.05)
 		var target := base - (sn * 0.10 + 0.04) * float(i) + flutter * (0.6 + float(i) * 0.25)
 		var stiff := 30.0 - float(i) * 3.0
-		_cape_vel[i] = (float(_cape_vel[i]) + (target - float(_cape_angles[i])) * stiff * delta) * maxf(0.0, 1.0 - 6.5 * delta)
+		_cape_vel[i] = (float(_cape_vel[i]) + (target - float(_cape_angles[i])) * stiff * delta) * exp(-6.5 * delta)
 		_cape_angles[i] = clampf(float(_cape_angles[i]) + float(_cape_vel[i]) * delta, -1.35, 0.35)
 		var parent_a := 0.0 if i == 0 else float(_cape_angles[i - 1])
 		var seg_node: Node3D = _cape_chain[i]
@@ -669,7 +669,8 @@ func _trail_key(arc: float, radius: float, color: Color) -> String:
 
 
 func _update_trail(arc_deg: float, radius: float, color: Color, alpha: float) -> void:
-	var col := Color(color.r, color.g, color.b, clampf(alpha, 0.0, 0.85) * color.a)
+	# Peak opacity capped at 0.40 to keep combat readable; ribbon hugs cutting edge (0.68 -> 0.96 of radius)
+	var col := Color(color.r, color.g, color.b, clampf(alpha, 0.0, 0.40) * color.a)
 	var key := _trail_key(arc_deg, radius, col)
 	if key != _last_trail_key:
 		_last_trail_key = key
@@ -681,8 +682,8 @@ func _update_trail(arc_deg: float, radius: float, color: Color, alpha: float) ->
 		for i in segments + 1:
 			var a := lerpf(-half, half, float(i) / float(segments))
 			var dir := Vector3(sin(a), 0.0, -cos(a))
-			_trail_mesh.surface_add_vertex(dir * radius * 0.38 + Vector3(0, sin(a) * 0.08, 0))
-			_trail_mesh.surface_add_vertex(dir * radius * 0.92 + Vector3(0, sin(a) * 0.16, 0))
+			_trail_mesh.surface_add_vertex(dir * radius * 0.68 + Vector3(0, sin(a) * 0.06, 0))
+			_trail_mesh.surface_add_vertex(dir * radius * 0.96 + Vector3(0, sin(a) * 0.14, 0))
 		_trail_mesh.surface_end()
 	_trail_mat.albedo_color = col
 	_trail.visible = true
@@ -879,6 +880,19 @@ func _pose_attack(t: float) -> void:
 	var w := clampf(t / startup, 0.0, 1.0)
 	var h := clampf((t - startup) / active, 0.0, 1.0)
 	var r := clampf((t - startup - active) / recovery, 0.0, 1.0)
+	# Kinetic-chain phase lag: hips lead (t), spine trails ~50ms, shoulder ~80ms, weapon mount ~110ms.
+	var t_spine := maxf(0.0, t - 0.05)
+	var t_arm := maxf(0.0, t - 0.08)
+	var t_weap := maxf(0.0, t - 0.11)
+	var w_s := clampf(t_spine / startup, 0.0, 1.0)
+	var h_s := clampf((t_spine - startup) / active, 0.0, 1.0)
+	var r_s := clampf((t_spine - startup - active) / recovery, 0.0, 1.0)
+	var w_a := clampf(t_arm / startup, 0.0, 1.0)
+	var h_a := clampf((t_arm - startup) / active, 0.0, 1.0)
+	var r_a := clampf((t_arm - startup - active) / recovery, 0.0, 1.0)
+	var w_w := clampf(t_weap / startup, 0.0, 1.0)
+	var h_w := clampf((t_weap - startup) / active, 0.0, 1.0)
+	var r_w := clampf((t_weap - startup - active) / recovery, 0.0, 1.0)
 	var is_dash := String(move.get("type", "")) == "dash"
 	var move_id: String = player.current_move_id
 	var sgn := 1.0 if (move_id.ends_with("1") or move_id.ends_with("3") or move_id.ends_with("s1")) else -1.0
@@ -886,74 +900,75 @@ func _pose_attack(t: float) -> void:
 	var launcher := float(move.get("launch", 0.0)) > 0.0
 	var windup := smoothstep(0.0, 1.0, w)
 	var lead := smoothstep(0.0, 1.0, h) * (1.0 - smoothstep(0.0, 1.0, r))
+	var lead_s := smoothstep(0.0, 1.0, h_s) * (1.0 - smoothstep(0.0, 1.0, r_s))
 	_body.position.x = -sgn * 0.075 * (windup * 0.35 + lead)
-	_torso.position.x = -sgn * 0.045 * lead
-	_torso.rotation.z = -sgn * 0.09 * lead
-	var flex := 1.0 + 0.045 * lead
+	_torso.position.x = -sgn * 0.045 * lead_s
+	_torso.rotation.z = clampf(-sgn * 0.09 * lead_s, -0.35, 0.35)
+	var flex := 1.0 + 0.045 * lead_s
 	_arm_r.scale = Vector3(flex, flex, flex)
-	_arm_l.scale = Vector3(1.0 + 0.02 * lead, 1.0 + 0.02 * lead, 1.0 + 0.02 * lead)
+	_arm_l.scale = Vector3(1.0 + 0.02 * lead_s, 1.0 + 0.02 * lead_s, 1.0 + 0.02 * lead_s)
 
 	if not player.is_on_floor():
 		_body.position.y += 0.12
 		_leg_l.rotation.x = 0.55
 		_leg_r.rotation.x = -0.35
 		if launcher:
-			_torso.rotation.x = -0.35 + 0.75 * h
-			_arm_r.rotation = Vector3(-2.4 + 2.8 * h, 0.0, -0.35)
-			_arm_l.rotation = Vector3(-2.2 + 2.6 * h, 0.0, 0.35)
+			_torso.rotation.x = clampf(-0.35 + 0.75 * h_s, -0.55, 0.65)
+			_arm_r.rotation = Vector3(-2.4 + 2.8 * h_a, 0.0, -0.35)
+			_arm_l.rotation = Vector3(-2.2 + 2.6 * h_a, 0.0, 0.35)
 			if weapon_class == "greataxe":
-				_mount_r.rotation_degrees = Vector3(-110 + 180 * h, 0, 20)
+				_mount_r.rotation_degrees = Vector3(-110 + 180 * h_w, 0, 20)
 			else:
-				_mount_r.rotation_degrees = Vector3(-120 + 170 * h, 0, -20)
-				_mount_l.rotation_degrees = Vector3(-120 + 170 * h, 0, 20)
+				_mount_r.rotation_degrees = Vector3(-120 + 170 * h_w, 0, -20)
+				_mount_l.rotation_degrees = Vector3(-120 + 170 * h_w, 0, 20)
 			return
 
 	if weapon_class == "greataxe":
 		if is_dash:
-			_torso.rotation.x = _phase3(w, h, r, Vector3(0.35, 0.0, 0.0), Vector3(0.62, 0.0, 0.0), Vector3.ZERO).x
+			_torso.rotation.x = clampf(_phase3(w_s, h_s, r_s, Vector3(0.35, 0.0, 0.0), Vector3(0.62, 0.0, 0.0), Vector3.ZERO).x, -0.55, 0.65)
 			_torso.position.y = 1.10
-			_arm_r.rotation = _phase3(w, h, r, Vector3(0.7, 0.0, -0.3), Vector3(1.35, 0.0, 0.0), Vector3(-0.38, 0.0, -0.20))
+			_arm_r.rotation = _phase3(w_a, h_a, r_a, Vector3(0.7, 0.0, -0.3), Vector3(1.35, 0.0, 0.0), Vector3(-0.38, 0.0, -0.20))
 			_arm_l.rotation = Vector3(0.7, 0.0, 0.35)
-			_mount_r.rotation_degrees = _phase3(w, h, r, Vector3(-40, 0, 5), Vector3(-86, 0, 2), Vector3(30, 14, 36))
+			_mount_r.rotation_degrees = _phase3(w_w, h_w, r_w, Vector3(-40, 0, 5), Vector3(-86, 0, 2), Vector3(30, 14, 36))
 		else:
 			var amp := 1.10 if heavy else 0.95
-			_torso.rotation.y = _phase3(w, h, r, Vector3(sgn * 0.92 * amp, 0, 0), Vector3(-sgn * 0.95 * amp, 0, 0), Vector3.ZERO).x
-			_torso.rotation.x = _phase3(w, h, r, Vector3(-0.18, 0, 0), Vector3(0.42, 0, 0), Vector3.ZERO).x
+			_torso.rotation.y = clampf(_phase3(w_s, h_s, r_s, Vector3(sgn * 0.92 * amp, 0, 0), Vector3(-sgn * 0.95 * amp, 0, 0), Vector3.ZERO).x, -1.15, 1.15)
+			_torso.rotation.x = clampf(_phase3(w_s, h_s, r_s, Vector3(-0.18, 0, 0), Vector3(0.42, 0, 0), Vector3.ZERO).x, -0.55, 0.65)
 			_torso.position.y = 1.12
-			_arm_r.rotation = _phase3(w, h, r, Vector3(-2.15, 0.0, -0.5 * sgn), Vector3(0.98, 0.0, -0.14 * sgn), Vector3(-0.38, 0.0, -0.20))
-			_arm_l.rotation = _phase3(w, h, r, Vector3(-0.7, 0.0, 0.5), Vector3(0.35, 0.0, 0.22), Vector3(0.10, 0.0, 0.24))
-			_mount_r.rotation_degrees = _phase3(w, h, r, Vector3(-34, sgn * 30, 14), Vector3(58, -sgn * 26, 24), Vector3(30, 14, 36))
+			_arm_r.rotation = _phase3(w_a, h_a, r_a, Vector3(-2.15, 0.0, -0.5 * sgn), Vector3(0.98, 0.0, -0.14 * sgn), Vector3(-0.38, 0.0, -0.20))
+			_arm_l.rotation = _phase3(w_a, h_a, r_a, Vector3(-0.7, 0.0, 0.5), Vector3(0.35, 0.0, 0.22), Vector3(0.10, 0.0, 0.24))
+			_mount_r.rotation_degrees = _phase3(w_w, h_w, r_w, Vector3(-34, sgn * 30, 14), Vector3(58, -sgn * 26, 24), Vector3(30, 14, 36))
 			_leg_l.rotation.x = 0.25 + 0.25 * h
 			_leg_r.rotation.x = -0.30 - 0.2 * h
 	else:
 		if is_dash:
-			_torso.rotation.x = _phase3(w, h, r, Vector3(0.32, 0.0, 0.0), Vector3(0.55, 0.0, 0.0), Vector3.ZERO).x
+			_torso.rotation.x = clampf(_phase3(w_s, h_s, r_s, Vector3(0.32, 0.0, 0.0), Vector3(0.55, 0.0, 0.0), Vector3.ZERO).x, -0.55, 0.65)
 			_torso.position.y = 1.10
-			_arm_r.rotation = _phase3(w, h, r, Vector3(0.6, 0, -0.5), Vector3(1.25, 0, -0.15), Vector3(-0.18, 0, -0.26))
-			_arm_l.rotation = _phase3(w, h, r, Vector3(0.6, 0, 0.5), Vector3(1.25, 0, 0.15), Vector3(-0.18, 0, 0.26))
+			_arm_r.rotation = _phase3(w_a, h_a, r_a, Vector3(0.6, 0, -0.5), Vector3(1.25, 0, -0.15), Vector3(-0.18, 0, -0.26))
+			_arm_l.rotation = _phase3(w_a, h_a, r_a, Vector3(0.6, 0, 0.5), Vector3(1.25, 0, 0.15), Vector3(-0.18, 0, 0.26))
 			_mount_r.rotation_degrees = Vector3(-78, 0, -18)
 			_mount_l.rotation_degrees = Vector3(-78, 0, 18)
 		elif float(move.get("hit_arc", 120.0)) >= 350.0:
-			_torso.rotation.y = _phase3(w, h, r, Vector3(-0.65, 0, 0), Vector3(TAU - 0.25, 0, 0), Vector3.ZERO).x
+			_torso.rotation.y = _phase3(w_s, h_s, r_s, Vector3(-0.65, 0, 0), Vector3(TAU - 0.25, 0, 0), Vector3.ZERO).x
 			_torso.rotation.x = 0.18
 			_arm_r.rotation = Vector3(-1.25, 0, -0.95)
 			_arm_l.rotation = Vector3(-1.25, 0, 0.95)
 			_mount_r.rotation_degrees = Vector3(-64, 0, -76)
 			_mount_l.rotation_degrees = Vector3(-64, 0, 76)
 		else:
-			_torso.rotation.y = _phase3(w, h, r, Vector3(sgn * 0.85, 0, 0), Vector3(-sgn * 0.90, 0, 0), Vector3.ZERO).x
-			_torso.rotation.x = _phase3(w, h, r, Vector3(-0.12, 0, 0), Vector3(0.35, 0, 0), Vector3.ZERO).x
+			_torso.rotation.y = clampf(_phase3(w_s, h_s, r_s, Vector3(sgn * 0.85, 0, 0), Vector3(-sgn * 0.90, 0, 0), Vector3.ZERO).x, -1.15, 1.15)
+			_torso.rotation.x = clampf(_phase3(w_s, h_s, r_s, Vector3(-0.12, 0, 0), Vector3(0.35, 0, 0), Vector3.ZERO).x, -0.55, 0.65)
 			_torso.position.y = 1.13
-			_arm_r.rotation = _phase3(w, h, r, Vector3(-1.75, 0, -0.5 * sgn), Vector3(0.95, 0, -0.10 * sgn), Vector3(-0.18, 0, -0.26))
-			_arm_l.rotation = _phase3(w, h, r, Vector3(-1.55, 0, 0.55 * sgn), Vector3(0.80, 0, 0.16 * sgn), Vector3(-0.18, 0, 0.26))
-			_mount_r.rotation_degrees = _phase3(w, h, r, Vector3(-128, sgn * 28, -12), Vector3(-52, -sgn * 22, 8), Vector3(-96, 0, -10))
-			_mount_l.rotation_degrees = _phase3(w, h, r, Vector3(-128, -sgn * 28, 12), Vector3(-52, sgn * 22, -8), Vector3(-96, 0, 10))
+			_arm_r.rotation = _phase3(w_a, h_a, r_a, Vector3(-1.75, 0, -0.5 * sgn), Vector3(0.95, 0, -0.10 * sgn), Vector3(-0.18, 0, -0.26))
+			_arm_l.rotation = _phase3(w_a, h_a, r_a, Vector3(-1.55, 0, 0.55 * sgn), Vector3(0.80, 0, 0.16 * sgn), Vector3(-0.18, 0, 0.26))
+			_mount_r.rotation_degrees = _phase3(w_w, h_w, r_w, Vector3(-128, sgn * 28, -12), Vector3(-52, -sgn * 22, 8), Vector3(-96, 0, -10))
+			_mount_l.rotation_degrees = _phase3(w_w, h_w, r_w, Vector3(-128, -sgn * 28, 12), Vector3(-52, sgn * 22, -8), Vector3(-96, 0, 10))
 			_leg_l.rotation.x = 0.2
 			_leg_r.rotation.x = -0.25
 
 	# Head stabilises against the torso twist; the chest settles after impact.
 	_head.rotation.y = -_torso.rotation.y * 0.38
-	_head.rotation.x = -_torso.rotation.x * 0.22 + 0.06 * lead
+	_head.rotation.x = -_torso.rotation.x * 0.22 + 0.06 * lead_s
 
 	# Trail shows only while the attack is active.
 	if t >= startup - 0.01 and t <= startup + active + 0.05:
