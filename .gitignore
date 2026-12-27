@@ -7,3 +7,6 @@
 *.blend1
 .DS_Store
 Thumbs.db
+
+# Date-stamped local edit backups (not source).
+*.bak-*
